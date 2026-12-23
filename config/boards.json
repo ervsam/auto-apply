@@ -1,0 +1,2631 @@
+{
+  "_comment": "source is greenhouse | ashby | lever | breezy | bamboohr | workday, or unknown / unreachable. `probe --write` resolves the first five; workday is configured by hand (host + site) and never probed. Slugs and tenants come from job URLs.",
+  "boards": [
+    {
+      "token": "1password",
+      "source": "ashby",
+      "display_name": "1Password",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "2k",
+      "source": "greenhouse",
+      "enabled": true,
+      "display_name": "2K",
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "NPX",
+      "source": "ashby",
+      "display_name": "NPX",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "Superhuman Platform Inc",
+      "source": "ashby",
+      "display_name": "Superhuman",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "abcellera",
+      "source": "greenhouse",
+      "display_name": "AbCellera",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "achievers",
+      "source": "lever",
+      "display_name": "Achievers",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "ada",
+      "source": "unreachable",
+      "display_name": null,
+      "enabled": false
+    },
+    {
+      "token": "aerovect",
+      "source": "ashby",
+      "display_name": "AeroVect",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "affinity",
+      "source": "ashby",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "affirm",
+      "source": "greenhouse",
+      "display_name": "Affirm",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "alsglobal",
+      "source": "workday",
+      "display_name": "ALS",
+      "enabled": true,
+      "host": "alsglobal.wd103.myworkdayjobs.com",
+      "site": "External",
+      "last_fetched": "2026-12-21"
+    },
+    {
+      "token": "altaml",
+      "source": "lever",
+      "display_name": "AltaML",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "amazon",
+      "source": "breezy",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "amii",
+      "source": "bamboohr",
+      "display_name": "Amii",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "amplitude",
+      "source": "ashby",
+      "display_name": "Amplitude",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "anthropic",
+      "source": "greenhouse",
+      "display_name": "Anthropic",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "aon3d",
+      "source": "greenhouse",
+      "display_name": "AON3D",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "aperaaiinc",
+      "source": "unreachable",
+      "enabled": false,
+      "display_name": "Apera"
+    },
+    {
+      "token": "applied",
+      "source": "ashby",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23",
+      "display_name": "Applied Intuition"
+    },
+    {
+      "token": "arcadion",
+      "source": "bamboohr",
+      "enabled": true,
+      "display_name": "Arcadion",
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "arcteryx.com",
+      "source": "lever",
+      "display_name": "ARC\u2019TERYX",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "artefact",
+      "source": "greenhouse",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "asana",
+      "source": "greenhouse",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "ashby",
+      "source": "ashby",
+      "display_name": "Ashby",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "autodesk",
+      "source": "workday",
+      "display_name": "Autodesk",
+      "enabled": true,
+      "host": "autodesk.wd1.myworkdayjobs.com",
+      "site": "Ext",
+      "last_fetched": "2026-12-22"
+    },
+    {
+      "token": "baseten",
+      "source": "ashby",
+      "display_name": "Baseten",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "bb",
+      "source": "workday",
+      "display_name": "BlackBerry",
+      "enabled": true,
+      "host": "bb.wd3.myworkdayjobs.com",
+      "site": "blackberry"
+    },
+    {
+      "token": "bdo",
+      "source": "workday",
+      "display_name": "BDO",
+      "enabled": true,
+      "host": "bdo.wd3.myworkdayjobs.com",
+      "site": "BDO",
+      "last_fetched": "2026-12-21",
+      "last_kept": "2026-12-13"
+    },
+    {
+      "token": "benchsci",
+      "source": "ashby",
+      "display_name": null,
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "bhvr",
+      "source": "lever",
+      "display_name": "Behaviour Interactive",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "blackpoint cyber",
+      "source": "ashby",
+      "enabled": true,
+      "display_name": "Blackpoint Cyber",
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "bmo",
+      "source": "workday",
+      "display_name": "BMO",
+      "enabled": true,
+      "host": "bmo.wd3.myworkdayjobs.com",
+      "site": "External",
+      "last_fetched": "2026-12-21"
+    },
+    {
+      "token": "bosonai",
+      "source": "lever",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "bpmcpa",
+      "source": "lever",
+      "display_name": "BPM",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "bree",
+      "source": "ashby",
+      "display_name": "Bree",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "brex",
+      "source": "greenhouse",
+      "display_name": "Brex",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "caa",
+      "source": "bamboohr",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "cadence",
+      "source": "workday",
+      "display_name": "Cadence",
+      "enabled": true,
+      "host": "cadence.wd1.myworkdayjobs.com",
+      "site": "External_Careers",
+      "last_fetched": "2026-12-22",
+      "last_kept": "2026-12-20"
+    },
+    {
+      "token": "canonical",
+      "source": "greenhouse",
+      "display_name": "Canonical",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "capgemini",
+      "source": "breezy",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "capitalone",
+      "source": "workday",
+      "enabled": true,
+      "host": "capitalone.wd12.myworkdayjobs.com",
+      "site": "Capital_One",
+      "last_fetched": "2026-12-22",
+      "last_kept": "2026-12-22"
+    },
+    {
+      "token": "carta",
+      "source": "greenhouse",
+      "display_name": "Carta",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "censys",
+      "source": "greenhouse",
+      "display_name": "Censys",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "centraprise",
+      "source": "smartrecruiters",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "cerebras",
+      "source": "ashby",
+      "display_name": "Cerebras",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "cgf",
+      "source": "workday",
+      "display_name": "Canaccord Genuity",
+      "enabled": true,
+      "host": "cgf.wd10.myworkdayjobs.com",
+      "site": "CG",
+      "last_fetched": "2026-12-22"
+    },
+    {
+      "token": "ciena",
+      "source": "workday",
+      "enabled": true,
+      "host": "ciena.wd5.myworkdayjobs.com",
+      "site": "Careers",
+      "display_name": "Ciena"
+    },
+    {
+      "token": "cisco",
+      "source": "workday",
+      "enabled": true,
+      "host": "cisco.wd5.myworkdayjobs.com",
+      "site": "cisco_careers",
+      "display_name": "Cisco"
+    },
+    {
+      "token": "clarity",
+      "source": "unreachable",
+      "enabled": false,
+      "last_fetched": "2026-12-20"
+    },
+    {
+      "token": "claritymovescapital",
+      "source": "ashby",
+      "enabled": true,
+      "display_name": "Clarity",
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "clickhouse",
+      "source": "ashby",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23",
+      "display_name": "ClickHouse"
+    },
+    {
+      "token": "clio",
+      "source": "workday",
+      "display_name": "Clio",
+      "enabled": true,
+      "host": "clio.wd3.myworkdayjobs.com",
+      "site": "ClioCareerSite",
+      "last_fetched": "2026-12-21",
+      "last_kept": "2026-12-21"
+    },
+    {
+      "token": "cloud9",
+      "source": "greenhouse",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "coast",
+      "source": "greenhouse",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "cohere",
+      "source": "ashby",
+      "display_name": "Cohere",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "compass",
+      "source": "unreachable",
+      "enabled": false,
+      "last_fetched": "2026-12-20"
+    },
+    {
+      "token": "contactmonkey",
+      "source": "greenhouse",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "copperleaf",
+      "source": "unreachable",
+      "display_name": null,
+      "enabled": false
+    },
+    {
+      "token": "covergenius",
+      "source": "bamboohr",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "cresta",
+      "source": "greenhouse",
+      "display_name": "Cresta",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "d2l",
+      "source": "greenhouse",
+      "display_name": null,
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "d3security",
+      "source": "bamboohr",
+      "display_name": "D3 Security",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "darkvision",
+      "source": "rippling",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "databricks",
+      "source": "greenhouse",
+      "display_name": null,
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "dfx5hq",
+      "source": "bamboohr",
+      "enabled": true,
+      "display_name": "DFX5",
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "dialpad",
+      "source": "greenhouse",
+      "display_name": null,
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "didero",
+      "source": "ashby",
+      "display_name": "Didero",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "diligentcorporation",
+      "source": "greenhouse",
+      "enabled": true,
+      "display_name": "Diligent",
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "disco",
+      "source": "ashby",
+      "display_name": "Disco AI",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "djeholdings",
+      "source": "workday",
+      "display_name": "Edelman",
+      "enabled": true,
+      "host": "djeholdings.wd5.myworkdayjobs.com",
+      "site": "edelman-careers-E200",
+      "last_fetched": "2026-12-21",
+      "last_kept": "2026-12-08"
+    },
+    {
+      "token": "doordashcanada",
+      "source": "greenhouse",
+      "display_name": "DoorDash",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "dropbox",
+      "source": "greenhouse",
+      "display_name": "Dropbox",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "drweng",
+      "source": "greenhouse",
+      "display_name": "DRW",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "ed",
+      "source": "bamboohr",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "elastic",
+      "source": "greenhouse",
+      "display_name": "Elastic",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "ema",
+      "source": "ashby",
+      "display_name": "Ema",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "embedded",
+      "source": "greenhouse",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "epicgames",
+      "source": "greenhouse",
+      "display_name": "Epic Games",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "epoch-ai",
+      "source": "lever",
+      "display_name": "Epoch AI",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "eqbank",
+      "source": "lever",
+      "display_name": "EQ Bank",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "evismart",
+      "source": "greenhouse",
+      "enabled": true,
+      "display_name": "EviSmart",
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "exacare-ai",
+      "source": "ashby",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "faire",
+      "source": "greenhouse",
+      "display_name": null,
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "feathery",
+      "source": "ashby",
+      "display_name": "Feathery",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "fellowai",
+      "source": "ashby",
+      "display_name": "Fellow",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "financeit",
+      "source": "workable",
+      "enabled": true,
+      "display_name": "Financeit",
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "fivetran",
+      "source": "greenhouse",
+      "display_name": "Fivetran",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "flaglerhealth",
+      "source": "ashby",
+      "display_name": "Flagler Health",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "flexspring",
+      "source": "bamboohr",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23",
+      "display_name": "Flexspring"
+    },
+    {
+      "token": "float",
+      "source": "ashby",
+      "display_name": "Float",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "fullscript",
+      "source": "lever",
+      "display_name": "Fullscript",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "garobot",
+      "source": "bamboohr",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-15"
+    },
+    {
+      "token": "gauntlet",
+      "source": "lever",
+      "enabled": true,
+      "display_name": "Gauntlet Networks",
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "gdmsi",
+      "source": "smartrecruiters",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "generalmagic",
+      "source": "ashby",
+      "display_name": "General Magic",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "geniusai",
+      "source": "ashby",
+      "display_name": "Genius AI",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "georgian",
+      "source": "ashby",
+      "display_name": "Georgian",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "geotab",
+      "source": "greenhouse",
+      "display_name": "Geotab",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "gi",
+      "source": "workday",
+      "display_name": "TYLin",
+      "enabled": true,
+      "host": "gi.wd1.myworkdayjobs.com",
+      "site": "Global_Infrastructure",
+      "last_fetched": "2026-12-21"
+    },
+    {
+      "token": "gitlab",
+      "source": "greenhouse",
+      "display_name": "GitLab",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "godaddy",
+      "source": "greenhouse",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "gomotive",
+      "source": "greenhouse",
+      "display_name": "Motive",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "google",
+      "source": "breezy",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "gorgias",
+      "source": "ashby",
+      "display_name": "Gorgias",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "gradientmsp",
+      "source": "bamboohr",
+      "enabled": true,
+      "display_name": "Gradient MSP",
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "greenhouse",
+      "source": "greenhouse",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "harvey",
+      "source": "ashby",
+      "display_name": "Harvey",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "hcltech",
+      "source": "breezy",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "health",
+      "source": "bamboohr",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "heygen",
+      "source": "greenhouse",
+      "display_name": "HeyGen",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "hinge-health",
+      "source": "ashby",
+      "enabled": true,
+      "display_name": "Hinge Health",
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "hootsuite",
+      "source": "greenhouse",
+      "display_name": "Hootsuite",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-03"
+    },
+    {
+      "token": "human-computer-lab",
+      "source": "ashby",
+      "display_name": "Human Computer Lab",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "icounter",
+      "source": "ashby",
+      "display_name": "iCOUNTER",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-22"
+    },
+    {
+      "token": "infoblox",
+      "source": "unreachable",
+      "display_name": null,
+      "enabled": false
+    },
+    {
+      "token": "infosys",
+      "source": "breezy",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "innodatainc",
+      "source": "greenhouse",
+      "enabled": true,
+      "display_name": "Innodata",
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "insight",
+      "source": "greenhouse",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "instacart",
+      "source": "greenhouse",
+      "display_name": null,
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "instalilyai",
+      "source": "greenhouse",
+      "display_name": "InstaLILY",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "insurityllc",
+      "source": "greenhouse",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "intactfc",
+      "source": "workday",
+      "display_name": "Intact",
+      "enabled": true,
+      "host": "intactfc.wd3.myworkdayjobs.com",
+      "site": "intactfc"
+    },
+    {
+      "token": "island",
+      "source": "greenhouse",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "jane",
+      "source": "ashby",
+      "display_name": "Jane",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "jetsonhome",
+      "source": "greenhouse",
+      "display_name": "Jetson",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "jobber",
+      "source": "ashby",
+      "display_name": "Jobber",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "joinpogo",
+      "source": "ashby",
+      "display_name": "Pogo",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "justworks",
+      "source": "greenhouse",
+      "display_name": null,
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "kabam",
+      "source": "lever",
+      "display_name": "Kabam",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "kaseya",
+      "source": "greenhouse",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "kepler",
+      "source": "lever",
+      "display_name": "Kepler Communications",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "kinaxis",
+      "source": "unreachable",
+      "display_name": null,
+      "enabled": false
+    },
+    {
+      "token": "klue",
+      "source": "ashby",
+      "enabled": true,
+      "display_name": "Klue",
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "konradgroup",
+      "source": "greenhouse",
+      "display_name": "Konrad",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "kpmg",
+      "source": "lever",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "later",
+      "source": "greenhouse",
+      "display_name": "Later",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "layerzerolabs",
+      "source": "greenhouse",
+      "enabled": true,
+      "display_name": "LayerZero",
+      "last_fetched": "2026-12-21"
+    },
+    {
+      "token": "lorven-technologies",
+      "source": "breezy",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "lyft",
+      "source": "greenhouse",
+      "display_name": "Lyft",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "magnetforensics",
+      "source": "lever",
+      "display_name": "Magnet Forensics",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "maintainx",
+      "source": "ashby",
+      "display_name": "MaintainX",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "manulife",
+      "source": "workday",
+      "display_name": "Manulife",
+      "enabled": true,
+      "host": "manulife.wd3.myworkdayjobs.com",
+      "site": "MFCJH_Jobs"
+    },
+    {
+      "token": "maximizer",
+      "source": "greenhouse",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "mechanicalorchard",
+      "source": "unreachable",
+      "display_name": "Mechanical Orchard",
+      "enabled": false,
+      "last_fetched": "2026-12-20",
+      "last_kept": "2026-12-20"
+    },
+    {
+      "token": "mercury",
+      "source": "greenhouse",
+      "display_name": "Mercury",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "microsoft",
+      "source": "breezy",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "mindrobotics",
+      "source": "ashby",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-20"
+    },
+    {
+      "token": "mirego",
+      "source": "lever",
+      "display_name": "Mirego",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "mogo",
+      "source": "jazzhr",
+      "enabled": true,
+      "display_name": "Orion Digital",
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "momentenergy",
+      "source": "greenhouse",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23",
+      "display_name": "Moment Energy"
+    },
+    {
+      "token": "mongodb",
+      "source": "greenhouse",
+      "display_name": null,
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "motorolasolutions",
+      "source": "workday",
+      "display_name": "Motorola Solutions",
+      "enabled": true,
+      "host": "motorolasolutions.wd5.myworkdayjobs.com",
+      "site": "Careers",
+      "last_fetched": "2026-12-21",
+      "last_kept": "2026-12-14"
+    },
+    {
+      "token": "mozilla",
+      "source": "greenhouse",
+      "display_name": "Mozilla",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "mycroft",
+      "source": "ashby",
+      "display_name": "Mycroft",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "narvar",
+      "source": "greenhouse",
+      "display_name": "Narvar",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-03"
+    },
+    {
+      "token": "neofinancial",
+      "source": "ashby",
+      "display_name": "Neo Financial",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "neurohire-dot-a-i",
+      "source": "workable",
+      "enabled": false,
+      "display_name": "neurohire.ai"
+    },
+    {
+      "token": "numerixs-quant",
+      "source": "ashby",
+      "display_name": "Numerixs",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "nutanix",
+      "source": "unreachable",
+      "display_name": null,
+      "enabled": false
+    },
+    {
+      "token": "okta",
+      "source": "greenhouse",
+      "display_name": "Okta",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "omnimed",
+      "source": "bamboohr",
+      "display_name": "Omnimed",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "openai",
+      "source": "ashby",
+      "display_name": "OpenAI",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "opendoor",
+      "source": "rippling",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "opentable",
+      "source": "greenhouse",
+      "display_name": "OpenTable",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "orbital",
+      "source": "ashby",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "pagerduty",
+      "source": "greenhouse",
+      "display_name": "PagerDuty",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "pdf",
+      "source": "rippling",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "penninteractive",
+      "source": "greenhouse",
+      "display_name": "PENN Interactive",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "periodic-labs",
+      "source": "ashby",
+      "display_name": "Periodic Labs",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "perplexity",
+      "source": "ashby",
+      "display_name": "Perplexity",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "pfg",
+      "source": "workday",
+      "display_name": "Pattison Food Group",
+      "enabled": true,
+      "host": "pfg.wd3.myworkdayjobs.com",
+      "site": "PFGCareers",
+      "last_fetched": "2026-12-21",
+      "last_kept": "2026-12-19"
+    },
+    {
+      "token": "photonic",
+      "source": "unreachable",
+      "display_name": "Photonic",
+      "enabled": false
+    },
+    {
+      "token": "picovoice",
+      "source": "unreachable",
+      "display_name": null,
+      "enabled": false
+    },
+    {
+      "token": "pinterest",
+      "source": "greenhouse",
+      "display_name": "Pinterest",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "pixieset",
+      "source": "breezy",
+      "display_name": "Pixieset",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "planview",
+      "source": "unreachable",
+      "display_name": null,
+      "enabled": false
+    },
+    {
+      "token": "plotly",
+      "source": "ashby",
+      "display_name": "Plotly",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "pointclickcare",
+      "source": "lever",
+      "display_name": "PointClickCare",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "policyme",
+      "source": "lever",
+      "display_name": "PolicyMe",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "porter",
+      "source": "greenhouse",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "pragmatike",
+      "source": "ashby",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "premier",
+      "source": "breezy",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "procogia",
+      "source": "greenhouse",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "prolucid-technologies",
+      "source": "workable",
+      "enabled": true,
+      "display_name": "Prolucid Technologies",
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "prospect",
+      "source": "bamboohr",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "pwc",
+      "source": "breezy",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "quadbridge",
+      "source": "greenhouse",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "quandri",
+      "source": "lever",
+      "display_name": "Quandri",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "quora",
+      "source": "ashby",
+      "display_name": "Quora",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "raasinfotek",
+      "source": "smartrecruiters",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "rakuten",
+      "source": "workday",
+      "display_name": "Rakuten Kobo",
+      "enabled": true,
+      "host": "rakuten.wd1.myworkdayjobs.com",
+      "site": "Kobo"
+    },
+    {
+      "token": "ramp",
+      "source": "ashby",
+      "display_name": "Ramp",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "rbc",
+      "source": "workday",
+      "display_name": "RBC",
+      "enabled": true,
+      "host": "rbc.wd3.myworkdayjobs.com",
+      "site": "externalprivateposting",
+      "last_fetched": "2026-12-21",
+      "last_kept": "2026-12-14"
+    },
+    {
+      "token": "reddit",
+      "source": "greenhouse",
+      "display_name": "Reddit",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "relayfi",
+      "source": "ashby",
+      "display_name": "Relay",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "remarcable",
+      "source": "bamboohr",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "remitly",
+      "source": "workday",
+      "display_name": "Remitly",
+      "enabled": true,
+      "host": "remitly.wd5.myworkdayjobs.com",
+      "site": "Remitly_Careers",
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "render",
+      "source": "ashby",
+      "display_name": "Render",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "rivian",
+      "source": "unreachable",
+      "display_name": null,
+      "enabled": false
+    },
+    {
+      "token": "rivianvw.tech",
+      "source": "ashby",
+      "display_name": "Rivian and Volkswagen Group Technologies",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "robinhood",
+      "source": "greenhouse",
+      "display_name": "Robinhood",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "roblox",
+      "source": "greenhouse",
+      "display_name": "Roblox",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "robotsandpencils",
+      "source": "greenhouse",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "rocscience",
+      "source": "bamboohr",
+      "display_name": "Rocscience",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "royal",
+      "source": "bamboohr",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "sales",
+      "source": "rippling",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "salesforce",
+      "source": "workday",
+      "display_name": "Slack",
+      "enabled": true,
+      "host": "salesforce.wd12.myworkdayjobs.com",
+      "site": "Slack",
+      "last_fetched": "2026-12-21",
+      "last_kept": "2026-12-21"
+    },
+    {
+      "token": "samsara",
+      "source": "greenhouse",
+      "display_name": "Samsara",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "sanctuary",
+      "source": "ashby",
+      "display_name": "Sanctuary AI",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "sardine",
+      "source": "ashby",
+      "display_name": "Sardine",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "scalepad",
+      "source": "bamboohr",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "scout",
+      "source": "ashby",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "scribdinc",
+      "source": "ashby",
+      "enabled": true,
+      "display_name": "Scribd, Inc.",
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "searchapi",
+      "source": "ashby",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "securityscorecard",
+      "source": "greenhouse",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "semios",
+      "source": "unreachable",
+      "display_name": null,
+      "enabled": false
+    },
+    {
+      "token": "serverobotics",
+      "source": "ashby",
+      "enabled": true,
+      "display_name": "Serve Robotics",
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "shopify",
+      "source": "unreachable",
+      "display_name": null,
+      "enabled": false
+    },
+    {
+      "token": "shyftlabs",
+      "source": "lever",
+      "display_name": "ShyftLabs",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "sierra",
+      "source": "ashby",
+      "display_name": "Sierra",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "smart",
+      "source": "smartrecruiters",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "snowflake",
+      "source": "ashby",
+      "display_name": "Snowflake",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "software-engineer",
+      "source": "rippling",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "solink",
+      "source": "ashby",
+      "display_name": "Solink",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "sonypicturesimageworks",
+      "source": "greenhouse",
+      "display_name": "Sony Pictures Imageworks",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "sophos",
+      "source": "ashby",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23",
+      "display_name": "Sophos"
+    },
+    {
+      "token": "springfinancial",
+      "source": "bamboohr",
+      "display_name": "Spring Technology",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "sps",
+      "source": "bamboohr",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "stackadapt",
+      "source": "greenhouse",
+      "enabled": true,
+      "display_name": "StackAdapt",
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "stripe",
+      "source": "greenhouse",
+      "display_name": "Stripe",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "super.com",
+      "source": "ashby",
+      "display_name": "Super.com",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "tailscale",
+      "source": "greenhouse",
+      "display_name": "Tailscale",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "tantalussystems",
+      "source": "bamboohr",
+      "display_name": "Tantalus Systems",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "tata-consultancy-services",
+      "source": "breezy",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "td",
+      "source": "workday",
+      "enabled": true,
+      "host": "td.wd3.myworkdayjobs.com",
+      "site": "TD_Bank_Careers",
+      "last_fetched": "2026-12-21",
+      "last_kept": "2026-12-19"
+    },
+    {
+      "token": "technology",
+      "source": "greenhouse",
+      "enabled": true,
+      "last_fetched": "2026-12-21"
+    },
+    {
+      "token": "telesat",
+      "source": "lever",
+      "display_name": "Telesat",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "telus-digital",
+      "source": "ashby",
+      "display_name": "TELUS Digital",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "tempo-io",
+      "source": "ashby",
+      "display_name": "Tempo",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "temporal",
+      "source": "ashby",
+      "display_name": "Temporal",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "tenstorrent",
+      "source": "greenhouse",
+      "display_name": "Tenstorrent",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "thales",
+      "source": "smartrecruiters",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "thinkific",
+      "source": "greenhouse",
+      "display_name": null,
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "thomsonreuters",
+      "source": "workday",
+      "display_name": "Thomson Reuters",
+      "enabled": true,
+      "host": "thomsonreuters.wd5.myworkdayjobs.com",
+      "site": "External_Career_Site"
+    },
+    {
+      "token": "thoughtexchange",
+      "source": "greenhouse",
+      "display_name": "ThoughtExchange",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "thumbtack",
+      "source": "ashby",
+      "enabled": true,
+      "display_name": "Thumbtack",
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "tigera",
+      "source": "greenhouse",
+      "display_name": "Tigera",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "tobogganlabs",
+      "source": "greenhouse",
+      "display_name": "TobogganLabs",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "torcrobotics",
+      "source": "greenhouse",
+      "display_name": "Torc Robotics",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "trulioo",
+      "source": "ashby",
+      "display_name": null,
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-20"
+    },
+    {
+      "token": "twilio",
+      "source": "greenhouse",
+      "display_name": "Twilio",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "unbounce",
+      "source": "greenhouse",
+      "display_name": "Unbounce",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "university",
+      "source": "greenhouse",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "universityhealthnetwork",
+      "source": "smartrecruiters",
+      "enabled": true,
+      "display_name": "University Health Network",
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "upgrade",
+      "source": "greenhouse",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-14"
+    },
+    {
+      "token": "upstart",
+      "source": "greenhouse",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "valnetconcept",
+      "source": "jazzhr",
+      "enabled": true,
+      "display_name": "Valnet Freelance",
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "valsoft-corp",
+      "source": "workable",
+      "enabled": true,
+      "display_name": "Valsoft",
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "variationalai",
+      "source": "bamboohr",
+      "display_name": "Variational AI",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "veeda-ai",
+      "source": "ashby",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "veeva",
+      "source": "lever",
+      "display_name": "Veeva",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "velora",
+      "source": "greenhouse",
+      "display_name": "Velora",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "vhr-orbis",
+      "source": "workday",
+      "display_name": "Orbis",
+      "enabled": true,
+      "host": "vhr-orbis.wd3.myworkdayjobs.com",
+      "site": "Orbis_Careers",
+      "last_fetched": "2026-12-21"
+    },
+    {
+      "token": "vidyard",
+      "source": "unreachable",
+      "display_name": null,
+      "enabled": false
+    },
+    {
+      "token": "virtusa",
+      "source": "breezy",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "visier",
+      "source": "ashby",
+      "display_name": null,
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "vysystems",
+      "source": "smartrecruiters",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "waabi",
+      "source": "lever",
+      "display_name": "Waabi",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "wayve",
+      "source": "ashby",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23",
+      "display_name": "Wayve"
+    },
+    {
+      "token": "wealthsimple",
+      "source": "ashby",
+      "display_name": "Wealthsimple",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "weave",
+      "source": "ashby",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-20"
+    },
+    {
+      "token": "weir",
+      "source": "workday",
+      "display_name": "Weir Motion Metrics",
+      "enabled": true,
+      "host": "weir.wd3.myworkdayjobs.com",
+      "site": "Weir_External_Careers",
+      "last_fetched": "2026-12-21"
+    },
+    {
+      "token": "wellhealthtechnologiescorp",
+      "source": "jazzhr",
+      "enabled": true,
+      "display_name": "WELLSTAR Technologies",
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "workday",
+      "source": "workday",
+      "display_name": "Evisort",
+      "enabled": true,
+      "host": "workday.wd5.myworkdayjobs.com",
+      "site": "Workday",
+      "last_fetched": "2026-12-21",
+      "last_kept": "2026-12-21"
+    },
+    {
+      "token": "workstream",
+      "source": "greenhouse",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "xero",
+      "source": "ashby",
+      "enabled": true,
+      "display_name": "Xero",
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "xsolla",
+      "source": "lever",
+      "display_name": "Xsolla",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    },
+    {
+      "token": "yelp",
+      "source": "unreachable",
+      "display_name": null,
+      "enabled": false
+    },
+    {
+      "token": "you",
+      "source": "bamboohr",
+      "enabled": true,
+      "last_fetched": "2026-12-23"
+    },
+    {
+      "token": "zip",
+      "source": "ashby",
+      "display_name": "Zip",
+      "enabled": true,
+      "last_fetched": "2026-12-23",
+      "last_kept": "2026-12-23"
+    }
+  ],
+  "title_prefilter": {
+    "_comment": "Markers match on word boundaries, so 'ai' does not match 'maintain'. Phase 1 is sourcing, so this favours recall: a role wrongly dropped here is never seen again.",
+    "include_any": [
+      "agentic",
+      "ai",
+      "ai engineer",
+      "algorithm",
+      "algorithms",
+      "applied ai",
+      "applied scientist",
+      "artificial intelligence",
+      "backend developer",
+      "backend engineer",
+      "computer vision",
+      "data developer",
+      "data engineer",
+      "data science",
+      "data scientist",
+      "deep learning",
+      "forward deployed",
+      "full stack",
+      "fullstack",
+      "genai",
+      "generative ai",
+      "llm",
+      "machine learning",
+      "machine learning developer",
+      "member of technical staff",
+      "ml",
+      "ml developer",
+      "ml engineer",
+      "ml platform",
+      "mlops",
+      "nlp",
+      "platform engineer",
+      "python developer",
+      "quantitative",
+      "research engineer",
+      "research scientist",
+      "scientist",
+      "software developer",
+      "software development engineer",
+      "software engineer"
+    ],
+    "exclude_any": [
+      "account executive",
+      "co-op",
+      "coop",
+      "customer success",
+      "director",
+      "engineering manager",
+      "head of",
+      "intern",
+      "internship",
+      "manager",
+      "marketing",
+      "principal engineer",
+      "principal machine learning",
+      "principal software",
+      "product manager",
+      "recruiter",
+      "sales",
+      "staff engineer",
+      "staff machine learning",
+      "staff software",
+      "support engineer",
+      "vice president",
+      "vp "
+    ]
+  },
+  "location_filter": {
+    "_comment": "Canada is checked first, then foreign markers, then canada_weak (cities whose names are also foreign ones), and a string naming any other place is dropped. Only a string naming nowhere -- 'Remote', '2 Locations' -- falls to keep_unknown. Short province and state codes are matched with a leading comma, because bare 'on' matches London and Boston. Changed 2026-12-20: before that, an unrecognised place was kept, and the queue filled with Utrecht.",
+    "keep_unknown": true,
+    "canada_any": [
+      ", ab",
+      ", bc",
+      ", mb",
+      ", nb",
+      ", nl",
+      ", ns",
+      ", nt",
+      ", nu",
+      ", on",
+      ", pe",
+      ", qc",
+      ", sk",
+      ", yt",
+      "abbotsford",
+      "alberta",
+      "barrie",
+      "brampton",
+      "british columbia",
+      "burnaby",
+      "calgary",
+      "canada",
+      "canadian",
+      "charlottetown",
+      "chilliwack",
+      "coquitlam",
+      "edmonton",
+      "etobicoke",
+      "fredericton",
+      "gatineau",
+      "guelph",
+      "halifax",
+      "iqaluit",
+      "kamloops",
+      "kelowna",
+      "kitchener",
+      "langley",
+      "laval",
+      "lethbridge",
+      "manitoba",
+      "maple ridge",
+      "markham",
+      "mississauga",
+      "moncton",
+      "montreal",
+      "montr\u00e9al",
+      "nanaimo",
+      "new brunswick",
+      "new westminster",
+      "newfoundland",
+      "north van",
+      "north vancouver",
+      "north york",
+      "northwest territories",
+      "nova scotia",
+      "nunavut",
+      "oakville",
+      "ontario",
+      "oshawa",
+      "ottawa",
+      "pickering",
+      "port coquitlam",
+      "prince edward island",
+      "prince george",
+      "quebec",
+      "qu\u00e9bec",
+      "red deer",
+      "regina",
+      "saskatchewan",
+      "saskatoon",
+      "scarborough",
+      "sherbrooke",
+      "toronto",
+      "vancouver",
+      "vaughan",
+      "waterloo",
+      "west vancouver",
+      "whitby",
+      "white rock",
+      "whitehorse",
+      "winnipeg",
+      "yellowknife",
+      "yukon"
+    ],
+    "foreign_any": [
+      " uk",
+      ", ak",
+      ", al",
+      ", ar",
+      ", az",
+      ", co",
+      ", dc",
+      ", de",
+      ", eng",
+      ", fl",
+      ", ga",
+      ", hi",
+      ", ia",
+      ", id",
+      ", il",
+      ", in",
+      ", ks",
+      ", ky",
+      ", la",
+      ", ma",
+      ", md",
+      ", me",
+      ", mi",
+      ", mn",
+      ", mo",
+      ", ms",
+      ", mt",
+      ", nc",
+      ", nd",
+      ", ne",
+      ", nh",
+      ", nj",
+      ", nm",
+      ", nv",
+      ", ny",
+      ", oh",
+      ", ok",
+      ", or",
+      ", pa",
+      ", ri",
+      ", sc",
+      ", sd",
+      ", tn",
+      ", tx",
+      ", ut",
+      ", va",
+      ", vt",
+      ", wa",
+      ", wi",
+      ", wv",
+      "abu dhabi",
+      "accra",
+      "ahmedabad",
+      "alabama",
+      "alaska",
+      "amsterdam",
+      "ankara",
+      "apac",
+      "argentina",
+      "arizona",
+      "arkansas",
+      "armenia",
+      "athens",
+      "atlanta",
+      "auckland",
+      "austin",
+      "australia",
+      "austria",
+      "bangalore",
+      "bangkok",
+      "bangladesh",
+      "barcelona",
+      "beijing",
+      "belfast",
+      "belgium",
+      "belgrade",
+      "bengaluru",
+      "berlin",
+      "bogota",
+      "boston",
+      "brazil",
+      "brisbane",
+      "brno",
+      "bucharest",
+      "budapest",
+      "buenos aires",
+      "bulgaria",
+      "cairo",
+      "california",
+      "cape town",
+      "cebu",
+      "chandigarh",
+      "chengdu",
+      "chennai",
+      "chicago",
+      "china",
+      "coimbatore",
+      "colombia",
+      "colombo",
+      "colorado",
+      "connecticut",
+      "copenhagen",
+      "costa rica",
+      "croatia",
+      "czech",
+      "dallas",
+      "delaware",
+      "denmark",
+      "denver",
+      "dhaka",
+      "doha",
+      "dominican republic",
+      "dubai",
+      "dublin",
+      "edinburgh",
+      "egypt",
+      "el salvador",
+      "emea",
+      "england",
+      "estonia",
+      "europe",
+      "finland",
+      "florida",
+      "france",
+      "geneva",
+      "georgia",
+      "georgia, country",
+      "germany",
+      "glasgow",
+      "greece",
+      "guadalajara",
+      "guangzhou",
+      "guatemala",
+      "gurgaon",
+      "gurugram",
+      "haifa",
+      "hamburg",
+      "hangzhou",
+      "hanoi",
+      "hawaii",
+      "helsinki",
+      "ho chi minh",
+      "honduras",
+      "hong kong",
+      "houston",
+      "hsinchu",
+      "hungary",
+      "hyderabad",
+      "idaho",
+      "illinois",
+      "india",
+      "indiana",
+      "indonesia",
+      "indore",
+      "iowa",
+      "ireland",
+      "islamabad",
+      "israel",
+      "istanbul",
+      "italy",
+      "jaipur",
+      "jakarta",
+      "japan",
+      "johannesburg",
+      "kansas",
+      "kaohsiung",
+      "karachi",
+      "kazakhstan",
+      "kentucky",
+      "kenya",
+      "kochi",
+      "kolkata",
+      "korea",
+      "krakow",
+      "kuala lumpur",
+      "kyoto",
+      "lagos",
+      "lahore",
+      "latam",
+      "latvia",
+      "lima",
+      "lisbon",
+      "lithuania",
+      "los angeles",
+      "louisiana",
+      "lyon",
+      "madrid",
+      "maine",
+      "malaysia",
+      "manchester",
+      "manila",
+      "maryland",
+      "massachusetts",
+      "medellin",
+      "melbourne",
+      "mexico",
+      "mexico city",
+      "miami",
+      "michigan",
+      "middle east",
+      "milan",
+      "minnesota",
+      "mississippi",
+      "missouri",
+      "mohali",
+      "montana",
+      "monterrey",
+      "montevideo",
+      "morocco",
+      "mumbai",
+      "munich",
+      "nairobi",
+      "nebraska",
+      "nepal",
+      "netherlands",
+      "nevada",
+      "new hampshire",
+      "new jersey",
+      "new mexico",
+      "new york",
+      "new zealand",
+      "newcastle",
+      "nigeria",
+      "noida",
+      "north carolina",
+      "north dakota",
+      "norway",
+      "nottingham",
+      "ohio",
+      "oklahoma",
+      "oregon",
+      "osaka",
+      "oslo",
+      "pakistan",
+      "palo alto",
+      "panama",
+      "paris",
+      "penang",
+      "pennsylvania",
+      "perth",
+      "philippines",
+      "phoenix",
+      "poland",
+      "portland",
+      "porto",
+      "portugal",
+      "prague",
+      "puerto rico",
+      "pune",
+      "qatar",
+      "remote (us",
+      "remote - us",
+      "remote us",
+      "rhode island",
+      "rio de janeiro",
+      "riyadh",
+      "romania",
+      "rome",
+      "rotterdam",
+      "san francisco",
+      "san jose, costa rica",
+      "santiago",
+      "sao paulo",
+      "saudi",
+      "scotland",
+      "seattle",
+      "seoul",
+      "serbia",
+      "shanghai",
+      "shenzhen",
+      "singapore",
+      "slovakia",
+      "sofia",
+      "south africa",
+      "south carolina",
+      "south dakota",
+      "south korea",
+      "spain",
+      "sri lanka",
+      "stockholm",
+      "suzhou",
+      "sweden",
+      "switzerland",
+      "sydney",
+      "s\u00e3o paulo",
+      "taipei",
+      "taiwan",
+      "tel aviv",
+      "tennessee",
+      "texas",
+      "thailand",
+      "thiruvananthapuram",
+      "tokyo",
+      "trivandrum",
+      "turkey",
+      "u.s.",
+      "uae",
+      "uk (",
+      "ukraine",
+      "united kingdom",
+      "united states",
+      "usa",
+      "utah",
+      "vermont",
+      "vietnam",
+      "virginia",
+      "wales",
+      "warsaw",
+      "washington",
+      "wellington",
+      "west virginia",
+      "wisconsin",
+      "wroclaw",
+      "wuhan",
+      "wyoming",
+      "xi'an",
+      "yokohama",
+      "zagreb",
+      "zhubei",
+      "zurich"
+    ],
+    "canada_weak": [
+      "ajax",
+      "brantford",
+      "burlington",
+      "cambridge",
+      "delta",
+      "hamilton",
+      "kingston",
+      "london",
+      "milton",
+      "newmarket",
+      "richmond",
+      "surrey",
+      "victoria",
+      "windsor"
+    ]
+  },
+  "max_age_days": 30,
+  "_max_age_comment": "Postings older than this are dropped during `run`, before dedupe and before anything is judged. Undated postings are kept. Override with --max-age-days.",
+  "paths": {
+    "_comment": "Where tailored output goes. ~ is expanded; a relative path is under the repo root.",
+    "resume_base": "~/Documents/Claude/Projects/job search/Ervin_Samuel_resume.tex",
+    "resume_out_dir": "applications",
+    "vault_applications": "~/Desktop/claude/Obsidian Vault/Job Search/Applications",
+    "vault_runs": "~/Desktop/claude/Obsidian Vault/Job Search/Auto-apply runs"
+  },
+  "probed_sources": [
+    "ashby",
+    "bamboohr",
+    "breezy",
+    "greenhouse",
+    "jazzhr",
+    "lever",
+    "rippling",
+    "smartrecruiters",
+    "workable",
+    "workday"
+  ],
+  "approved_rules": [
+    "headings"
+  ],
+  "letter_rules": [
+    "main_duty",
+    "two_gaps"
+  ],
+  "ask_first": {
+    "_comment": "Never added automatically from the GitHub lists. weekday-1 is a recruiter; rws posts one-off language tasks.",
+    "tokens": [
+      "weekday-1",
+      "rws"
+    ]
+  }
+}

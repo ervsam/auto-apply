@@ -1,0 +1,42 @@
+# Everything personal. This repo is the code; the job search it ran is not
+# public, and nothing below is recoverable once pushed.
+
+# 63 folders of tailored resumes and drafted letters, each carrying a phone
+# number and an email address.
+applications/
+
+# The tracker snapshot, every scraped posting, every cached judgment, the run
+# logs and the queues.
+/data/
+
+# The verified-facts profile and the evidence inventory: what he can and
+# cannot claim, written for himself.
+config/profile.md
+config/evidence.md
+config/drafts/
+config/good-letters/
+config/false-claims.json
+config/private.json
+
+# The launchd files for one Mac. scripts/autoapply.example.plist is the pattern.
+scripts/com.*.plist
+
+# Local leftovers.
+_to_delete/
+*.bak-*
+
+# The internal engineering notes this project was built from. README.md is the
+# public one.
+NOTES.md
+
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Expert labels for sent letters: 23 real companies and a per-letter
+# critique. The mechanism is interesting; the application history is not
+# public. tests/test_labels.py only reads them, so the suite runs without it.
+tests/letter_labels.py
+tests/test_labels.py
+config/prompts/

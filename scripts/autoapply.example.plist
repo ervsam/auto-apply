@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Runs scripts/daily.sh every morning on macOS. Replace /path/to/auto-apply,
+     save it as ~/Library/LaunchAgents/com.example.autoapply.plist, and load it
+     with launchctl bootstrap. weekly.sh and retry.sh are scheduled the same
+     way: weekly.sh with a Weekday key, retry.sh some hours after this one. -->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.example.autoapply</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/path/to/auto-apply/scripts/daily.sh</string>
+  </array>
+
+  <!-- 07:10, not 07:00: Workday limits requests per IP, and scheduled jobs
+       everywhere fire on the hour. -->
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Hour</key><integer>7</integer>
+    <key>Minute</key><integer>10</integer>
+  </dict>
+
+  <!-- A run missed because the Mac was off happens at login instead. daily.sh
+       exits at once if the day's run already finished. -->
+  <key>RunAtLoad</key>
+  <true/>
+
+  <key>StandardOutPath</key>
+  <string>/path/to/auto-apply/data/logs/launchd.out</string>
+  <key>StandardErrorPath</key>
+  <string>/path/to/auto-apply/data/logs/launchd.err</string>
+</dict>
+</plist>

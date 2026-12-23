@@ -1,0 +1,81 @@
+{
+ "_note": "Captured 2026-12-21. The French company overview and the closing EEO and accommodation text were left out.",
+ "first_page": {
+  "total": 806,
+  "facets": [
+   {
+    "facetParameter": "locationMainGroup",
+    "values": [
+     {
+      "facetParameter": "locationCountry",
+      "descriptor": "Countries",
+      "values": [
+       {
+        "descriptor": "Canada",
+        "id": "a30a87ed25634629aa6c3958aa2b91ea",
+        "count": 26
+       },
+       {
+        "descriptor": "United States of America",
+        "id": "bc33aa3152ec42d4995f4791a106ed09",
+        "count": 400
+       }
+      ]
+     },
+     {
+      "facetParameter": "locations",
+      "descriptor": "Locations",
+      "values": [
+       {
+        "descriptor": "Vancouver, Canada",
+        "id": "d0be8406d7eb01e1ef6d1c418c8cf679",
+        "count": 16
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "jobPostings": []
+ },
+ "canada_page": {
+  "total": 26,
+  "jobPostings": [
+   {
+    "title": "Sr Software Engineer, Voice AI Agent Platform",
+    "externalPath": "/job/Ontario-Remote-Work/Sr-Software-Engineer--Voice-AI-Agent-Platform_R66145",
+    "locationsText": "Ontario Remote Work, More...",
+    "postedOn": "Posted Today",
+    "bulletFields": [
+     "Ontario Remote Work",
+     "R66145"
+    ]
+   },
+   {
+    "title": "Jr. Software Engineer, AI Agent Platform",
+    "externalPath": "/job/Ontario-Remote-Work/Jr-Software-Engineer--AI-Agent-Platform_R66300",
+    "locationsText": "Ontario Remote Work, More...",
+    "postedOn": "Posted Today",
+    "bulletFields": [
+     "Ontario Remote Work",
+     "R66300"
+    ]
+   }
+  ]
+ },
+ "detail": {
+  "jobPostingInfo": {
+   "title": "Jr. Software Engineer, AI Agent Platform",
+   "jobReqId": "R66300",
+   "location": "Ontario Remote Work",
+   "additionalLocations": [
+    "British Columbia Remote Work"
+   ],
+   "startDate": "2026-12-21",
+   "country": {
+    "descriptor": "Canada"
+   },
+   "jobDescription": "<h2><b>Company Overview</b></h2><p>At Motorola Solutions, we believe that everything starts with our people. We’re a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster the collaboration that’s critical for safer communities, safer schools, safer hospitals, safer businesses, and ultimately, safer nations. Connect with a career that matters, and help us build a safer future.</p><p></p><h2><br><b>Department Overview</b></h2>Hyper, a Motorola Solutions Company, is a leader in conversational, agentic AI designed to reduce the burden on understaffed public safety answering points (PSAPs) by handling non-emergency calls. It is revolutionizing emergency response systems through cutting-edge AI technologies. Our first product is reducing 911 wait times by alleviating administrative work from highly trained 911 telecommunicators.<h2><br>Job Description</h2><p>We’re looking for a Software Engineer to join the AI Agent Platform team behind Hyper’s emergency response products. </p><br><p>You’ll work alongside experienced engineers across real-time AI pipelines, telephony, backend infrastructure, and product surfaces. You’ll help influence architecture, build core product features, and shape how our team uses AI agents to move faster without compromising reliability, security, or product quality. We encourage engineers to use AI agents in their own work. But because this is mission-critical software, humans still own quality, judgment, and what ships.</p><h2></h2><h2>What You’ll Do</h2><ul><li>Build real-time voice AI features for emergency response workflows.</li><li>Design and operate LLM-powered systems that support human 911 telecommunicators.</li><li>Own features across the stack, from backend services and AI pipelines to frontend interfaces and internal tools.</li><li>Work on low-latency audio processing, streaming systems, telephony integrations, and human-in-the-loop AI workflows.</li><li>Help integrate speech models, LLMs, and emerging AI technologies into production systems.</li></ul><ul><li>Build strong habits around tests, code review, observability, and security from day one.</li><li>Help write and improve evaluation, testing, and observability for AI-assisted systems.</li><li>Participate in on-call responsibilities (with support and shadow rotations to start), backed by clear runbooks and blameless post-incident reviews.</li><li>Ask questions, dig into how things work, and bring fresh perspectives to the team.</li></ul><h2></h2><h2>You Might Be a Fit If</h2><ul><li>You’re curious about working across backend, infrastructure, AI, and product, even if you haven’t done it all yet.</li><li>You use AI tools daily, but you do not confuse speed with quality.</li><li>You care about quality — you write tests, read documentation, and try to understand a system before you change it.</li><li>You take feedback well and act on it.</li><li>You have strong product instincts and care about the humans using what you build.</li><li>You thrive in a small, fast-moving team where you’ll have real ownership early — and you’re comfortable asking for help.</li><li>You want to work on AI systems that matter beyond demos.</li></ul><h2></h2><h2>Relevant Experience</h2><p>We don’t expect you to have shipped production systems. We care most about engineering fundamentals, learning velocity, curiosity, and how you think. Coursework, internships, research, and personal projects all count.</p><p>Relevant exposure may include:</p><ul><li>Projects involving LLMs, AI agents, AI pipelines, RAG systems, evals, or prompt test harnesses.</li><li>Speech-to-Text, Text-to-Speech, Voice Activity Detection, endpointing, interruption handling, noise filtering, diarization, or audio streaming.</li><li>Telephony and voice infrastructure, including PSTN, SIP trunking, PBX, and call routing.</li><li>Real-time communication systems using WebRTC, WebSockets, RTP/SRTP, media streaming, or low-latency audio transport.</li><li>Programming in Elixir, Go, Python, Rust, or similar languages.</li><li>Familiarity with PostgreSQL or relational data modeling.</li><li>Exposure to cloud infrastructure on AWS, Azure, or GCP</li><li>Docker, Kubernetes, or similar deployment environments.</li><li>Internships or co-ops in software engineering, infrastructure, or AI/ML roles.</li></ul><br><p>You do not need experience in all of these areas. Most successful candidates will have experience in a few and curiosity to learn the rest</p><br><p>#LI-RS1</p><p>#LI-Remote</p><h2><br>Basic Requirements</h2><p>Bachelor's degree </p><p>Experience with LLMs, AI agents, AI pipelines, RAG systems, evals, or prompt test harnesses.</p><h2><br>Travel Requirements</h2>Under 10%<h2><br>Relocation Provided</h2>None<h2><br>Position Type</h2>New Grad<h2><br>Referral Payment Plan</h2>Yes<p><br><br><i><b>EEO Statement</b></i></p><p>Motorola Solutions is an Equal Opportunity Employer.</p>"
+  }
+ }
+}
