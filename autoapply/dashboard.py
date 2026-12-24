@@ -17,6 +17,7 @@ from typing import List
 from urllib.parse import quote
 
 from .changesview import changes_html
+from .places import places
 
 # The tab icon: a dark briefcase on yellow, drawn on a 32-unit grid with thick
 # shapes so it still reads at 16px. Yellow because the job boards open beside
@@ -64,11 +65,15 @@ code{font:13px/1.5 var(--mono);background:var(--head);padding:1px 6px;border-rad
 .count span{font-size:13px;color:var(--fg-dim)}
 .count b{font-weight:inherit;font-variant-numeric:tabular-nums}
 .ctrls{display:flex;gap:8px;margin-top:14px}
-.search,#sort{height:42px;border:1px solid #2b3445;border-radius:var(--r-sm);
+.search,.ctrls select{height:42px;border:1px solid #2b3445;border-radius:var(--r-sm);
   background:var(--sunken);color:var(--fg);font:14px var(--sans);padding:0 12px}
 .search{flex:1;min-width:0}
 .search::placeholder,textarea::placeholder{color:#7f899b}
-#sort{flex:none;color:var(--fg-soft);padding:0 8px}
+#sort{flex:none}
+.ctrls select{color:var(--fg-soft);padding:0 8px;min-width:0;text-overflow:ellipsis}
+.ctrls+.ctrls{margin-top:8px}.ctrls+.ctrls select{flex:1 1 0}
+#where.on{border-color:var(--accent);color:var(--fg);background:#192136}
+.none .btn{margin-top:14px}
 
 #rows{flex:1;overflow-y:auto;overscroll-behavior:contain;min-height:0;
   border-top:1px solid var(--line-soft)}
@@ -192,6 +197,26 @@ embed{display:block;width:100%;height:calc(100vh - 150px);min-height:420px;
   border-bottom:1px solid var(--line-soft);vertical-align:top}
 .lt th{color:var(--fg-dim);font-weight:500}
 .lt .short{white-space:nowrap}
+/* ---------- the application form ---------- */
+.fhead{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;
+  justify-content:space-between;margin-bottom:22px}
+.fhead p{margin:0}
+.fq{padding:18px 0;border-top:1px solid var(--line-soft)}
+.fq label.q,.fq .q{display:block;font-weight:650;color:var(--fg);max-width:76ch;
+  margin-bottom:8px;white-space:pre-line}
+.fq .q i{font-style:normal;font-weight:400;color:var(--fg-dim);font-size:13px}
+.fq textarea,.fq input[type=text],.fq select{width:100%;max-width:76ch;
+  background:var(--panel);color:var(--fg);border:1px solid #2b3445;
+  border-radius:var(--r-sm);padding:11px 13px;font:15px/1.55 var(--sans)}
+.fq textarea{min-height:150px;resize:vertical;display:block}
+.fq .tick{display:flex;gap:10px;align-items:flex-start;padding:5px 0;color:#dfe4ec}
+.fq .tick input{margin-top:5px;flex:none}
+.fq .st{display:block;font-size:13px;color:var(--fg-dim);margin-top:6px;max-width:76ch}
+.fq .st.warn{color:var(--warn)}
+.fgroup{margin:34px 0 10px;font-size:17px;color:var(--fg)}
+details.fdone{margin-top:30px}
+details.fdone summary{cursor:pointer;font-weight:650;color:var(--fg-mid);min-height:32px}
+.btn[disabled]{opacity:.55;cursor:default}
 /* ---------- what tailoring changed ---------- */
 .chgs>.lead{font-weight:600;margin-bottom:22px}
 .chg{padding:19px 22px 20px;border-radius:var(--r);background:var(--panel);margin-bottom:14px}
@@ -224,7 +249,7 @@ embed{display:block;width:100%;height:calc(100vh - 150px);min-height:420px;
   body.role #pane{display:block;overflow:visible}
   #list{border-right:0;min-height:100vh}
   #rows{overflow:visible}
-  .search,#sort,.note textarea{font-size:16px} /* or an iPhone zooms in */
+  .search,.ctrls select,.note textarea,.fq textarea,.fq input[type=text],.fq select{font-size:16px} /* or an iPhone zooms in */
   .x,.ghead{min-height:48px}
   .item{padding-top:13px;padding-bottom:14px}
   .back{display:inline-flex;align-items:center;min-height:44px;margin-bottom:4px;
@@ -261,9 +286,13 @@ JS = """
 data.forEach((r,i)=>{ r.rank0 = i; });
 
 let cur = 0, tab = 'fit';
-let qs = '', sortBy = 'best';
+let qs = '', sortBy = 'best', where = '';
+// How the list is grouped is a habit, so it is kept. Which place it shows is
+// not: a filter left on from yesterday would quietly hide today's roles.
+let groupBy = 'level';
+try { groupBy = localStorage.getItem('autoapply-group') || 'level'; } catch(e){}
 const blobs = {};
-const TABS = ['fit','letter','resume','changes','posting'];
+const TABS = ['fit','letter','resume','form','changes','posting'];
 
 // Where a note goes. The server writes data/feedback.json; a page opened
 // straight off disk has no server to post to, so it keeps the note in this
@@ -377,12 +406,78 @@ function sentText(r){
 const GROUPS = [['fix','To fix'], ['entry ai','Entry AI'], ['entry swe','Entry SWE'],
                 ['mid ai','Mid AI'], ['mid swe','Mid SWE'], ['senior','Senior'],
                 ['unranked','Unranked'], ['sent','Sent']];
+const levelOf = r => /^senior/.test(r.band) ? 'senior'
+  : GROUPS.some(g => g[0] === r.band) ? r.band : 'unranked';
 function groupOf(r){
   if(r.applied) return 'sent';
   if(!r.ready) return 'fix';
-  if(/^senior/.test(r.band)) return 'senior';
-  return GROUPS.some(g => g[0] === r.band) ? r.band : 'unranked';
+  return groupBy === 'level' ? levelOf(r) : 'at:' + placeName(placeOf(r));
 }
+
+// ---------- where ----------
+// A role can be open in several places. The filter finds it under any of
+// them; a group can only hold it once, and that is the place picked in the
+// filter, else the one at home, else the first one written.
+const HOME = 'Canada', NOWHERE = 'Location not clear';
+const placesOf = r => r.places || [];
+const cityName = p => p.city + (p.country === HOME || p.city === p.country
+                                  ? '' : ', ' + p.country);
+const isAt = (p, w) => w[0] === 'c' ? p.country === w.slice(2)
+                     : w[0] === 't' ? !!p.city && cityName(p) === w.slice(2)
+                     : w === 'r' && p.remote;
+function atPlace(r){
+  if(!where) return true;
+  if(where === '?') return !placesOf(r).length;
+  return placesOf(r).some(p => isAt(p, where))
+    || (where === 'r' && /remote/i.test(r.location||''));
+}
+function placeOf(r){
+  const ps = placesOf(r);
+  return (where && ps.find(p => isAt(p, where)))
+    || ps.find(p => p.country === HOME && p.city)
+    || ps.find(p => p.country === HOME) || ps[0];
+}
+function placeName(p){
+  if(!p) return NOWHERE;
+  if(groupBy === 'country') return p.country;
+  return p.city ? cityName(p)
+    : p.remote ? 'Remote, ' + p.country : p.country + ', no city given';
+}
+// Every place in the queue, commonest first, counting what is left to send.
+function fillWhere(){
+  const left = data.filter(r => !r.applied), n = {};
+  const add = (key, name) => { (n[key] = n[key] || {name, k: 0}).k++; };
+  left.forEach(r => {
+    const ps = placesOf(r);
+    new Set(ps.map(p => p.country)).forEach(c => add('c:' + c, c));
+    new Set(ps.filter(p => p.city).map(cityName)).forEach(c => add('t:' + c, c));
+    if(ps.some(p => p.remote) || /remote/i.test(r.location||'')) add('r', 'Remote');
+    if(!ps.length) add('?', NOWHERE);
+  });
+  if(where && !n[where]) n[where] = {name: where.replace(/^[ct]:/, ''), k: 0};
+  const opts = kind => Object.keys(n).filter(k => k[0] === kind)
+    .sort((a,b) => n[b].k - n[a].k || n[a].name.localeCompare(n[b].name))
+    .map(k => `<option value="${safe(k)}"${k === where ? ' selected' : ''}>`
+              + `${esc(n[k].name)} (${n[k].k})</option>`).join('');
+  const el = document.getElementById('where');
+  el.innerHTML = `<option value="">Anywhere</option>${opts('r')}`
+    + `<optgroup label="Country">${opts('c')}</optgroup>`
+    + `<optgroup label="City">${opts('t')}</optgroup>${opts('?')}`;
+  el.classList.toggle('on', !!where);
+}
+function whereText(){
+  return where === 'r' ? 'remote' : where === '?' ? 'with no clear location'
+                                  : 'in ' + where.slice(2);
+}
+function groupsShown(by){
+  if(groupBy === 'level') return GROUPS.filter(([g]) => by[g]);
+  const at = Object.keys(by).filter(g => g.startsWith('at:')).sort((a,b) =>
+    a.endsWith(NOWHERE) - b.endsWith(NOWHERE)
+    || by[b].length - by[a].length || a.localeCompare(b));
+  return [['fix','To fix'], ...at.map(g => [g, g.slice(3)]), ['sent','Sent']]
+    .filter(([g]) => by[g]);
+}
+
 // Unknown dates sort last either way: an unknown is not a fresh posting.
 const ageKey = r => known(r.age_days) ? r.age_days : 1e9;
 const SORTS = {
@@ -393,9 +488,12 @@ const SORTS = {
   company: (a,b) => (a.company||'').toLowerCase()
                       .localeCompare((b.company||'').toLowerCase())
                     || a.rank0 - b.rank0,
+  place:   (a,b) => { const at = r => { const p = placeOf(r);
+                        return p ? p.country + ' ' + (p.city || '~') : '~'; };
+                      return at(a).localeCompare(at(b)) || a.rank0 - b.rank0; },
 };
-const matches = r => !qs || ((r.company||'') + ' ' + (r.title||'') + ' '
-                             + (r.location||'')).toLowerCase().includes(qs);
+const matches = r => atPlace(r) && (!qs || ((r.company||'') + ' ' + (r.title||'') + ' '
+                             + (r.location||'')).toLowerCase().includes(qs));
 
 // "7 roles, 5 reasonable": the best chance in the level, so a folded line
 // still says whether it is worth opening.
@@ -412,11 +510,15 @@ function summary(rows){
 }
 function rowHtml(i, group){
   const r = data[i], [word, tone] = chanceOf(r);
+  // Under a city heading the city is known and the level is not.
+  const level = GROUPS.find(g => g[0] === levelOf(r))[1];
+  const sub = groupBy === 'level' || group === 'fix' || group === 'sent' ? r.location
+    : groupBy === 'city' ? level : level + ' · ' + r.location;
   const right = r.applied ? `<i>${esc(sentText(r))}</i>`
                           : `<i class=${tone}><strong>${esc(word)}</strong></i>`;
   return `<button class="item${r.applied?' done':''}${i===cur?' on':''}" data-i="${i}">
     <span class=ti><b title="${safe(r.title)}">${esc(r.title)}</b>${right}</span>
-    <span class=co><b>${esc(r.company)}${r.location ? ' · ' + esc(r.location) : ''}</b>
+    <span class=co><b>${esc(r.company)}${sub ? ' · ' + esc(sub) : ''}</b>
       ${r.applied ? '' : `<i>${esc(shortAge(r))}</i>`}</span>
     ${group === 'fix' ? `<span class=why>${esc(blocker(r) || 'see the checklist')}</span>` : ''}
   </button>`;
@@ -430,23 +532,29 @@ function buildList(){
   data.map((r,i)=>i).filter(i => matches(data[i]))
       .sort((x,y) => SORTS[sortBy](data[x], data[y]))
       .forEach(i => { const g = groupOf(data[i]); (by[g] = by[g] || []).push(i); });
-  const shown = GROUPS.filter(([g]) => by[g]);
+  const shown = groupsShown(by);
   view = shown.flatMap(([g]) => by[g]);
   if(!open){
     const first = shown.find(([g]) => g !== 'fix' && g !== 'sent');
     open = new Set(['fix', 'sent', first && first[0]]);
   }
+  if(open === 'all') open = new Set(shown.map(([g]) => g));
   if(!view.includes(cur) && view.length) cur = view[0];
+  fillWhere();
 
   const el = document.getElementById('rows');
   if(data.length) el.innerHTML = shown.map(([g, name]) => {
     const on = !!qs || open.has(g);
     const note = g === 'fix' || g === 'sent' ? by[g].length
                                              : summary(by[g].map(i => data[i]));
-    return `<button class="ghead ${g}${on?' open':''}" data-g="${g}" aria-expanded=${on}>`
-      + `<span class=g>${name}</span><span class=n>${note}</span></button>`
+    return `<button class="ghead${g==='fix'||g==='sent'?' '+g:''}${on?' open':''}" data-g="${safe(g)}" aria-expanded=${on}>`
+      + `<span class=g>${esc(name)}</span><span class=n>${note}</span></button>`
       + (on ? by[g].map(i => rowHtml(i, g)).join('') : '');
-  }).join('') || '<div class=none>No role matches this search.</div>';
+  }).join('') || `<div class=none>No role ${where ? esc(whereText()) : 'matches this search'}${
+      where && qs ? ' matches this search' : ''}.${
+      where ? '<br><button class=btn id=anywhere>Show anywhere</button>' : ''}</div>`;
+  const all = document.getElementById('anywhere');
+  if(all) all.onclick = () => setWhere('');
   el.querySelectorAll('.item').forEach(node =>
     node.onclick = () => { cur = +node.dataset.i; nextUp = null; paintList(); paint(); toPane(); });
   el.querySelectorAll('.ghead').forEach(node => node.onclick = () => {
@@ -529,6 +637,7 @@ function checklist(r){
 }
 
 function paint(){
+  listOpen = '';
   document.querySelectorAll('.x').forEach(b => b.classList.remove('on'));
   const r = data[cur];
   const pane = document.getElementById('pane');
@@ -536,7 +645,7 @@ function paint(){
   const gaps = r.gaps.length
     ? '<ul>'+r.gaps.map(g=>'<li>'+esc(g)+'</li>').join('')+'</ul>'
     : '<p class=empty>None recorded.</p>';
-  const label = {fit:'Fit', letter:'Letter', resume:'Resume',
+  const label = {fit:'Fit', letter:'Letter', resume:'Resume', form:'Form',
                  changes:'Changes', posting:'Posting'};
   const good = r.ready && !!r.url && !r.letter_issues.length;
   const fits = r.chance === 'reasonable';
@@ -596,6 +705,7 @@ function paint(){
         : '<div class=card><p class=empty>No PDF — pdflatex did not run. '
             +'Re-run <code>tailor --overwrite</code> for this role.</p></div>'}
     </section>
+    <section class="${tab==='form'?'on':''}">${tab==='form' ? formHtml(r) : ''}</section>
     <section class="${tab==='changes'?'on':''}">
       <div class=chgs>${r.changes}</div>
     </section>
@@ -609,8 +719,8 @@ function paint(){
   // Served over HTTP the file can be embedded by path, and the blob is
   // only needed for the file:// case Chrome refuses. Same bytes either
   // way; this just avoids decoding 14MB of base64 to show two pages.
-  const served = location.protocol !== 'file:';
-  const src = (kind, field) => (served && r[field]) ? r[field]
+  const http = location.protocol !== 'file:';
+  const src = (kind, field) => (http && r[field]) ? r[field]
                                                     : blobFor(cur, kind);
   const frame = document.getElementById('pdf');
   if(frame) frame.src = document.getElementById('pdflink').href = src('resume', 'pdf');
@@ -618,6 +728,7 @@ function paint(){
   if(letterFrame) letterFrame.src =
     document.getElementById('letterlink').href = src('letter', 'letter_pdf');
 
+  if(tab === 'form') wireForm(r);
   const mark = document.getElementById('mark');
   if(mark) mark.onclick = () => toggleApplied(cur);
 
@@ -636,6 +747,149 @@ function paint(){
       timer = setTimeout(()=>store(r.key, {comment: box.value}), 600); };
     box.onblur = () => { clearTimeout(timer); store(r.key, {comment: box.value}); };
   }
+}
+
+// ---------- the application form ----------
+const served = location.protocol !== 'file:' && liveForms !== null;
+if(liveForms) data.forEach(r => { if(r.key in liveForms) r.form = liveForms[r.key]; });
+async function post(where, body){
+  const res = await fetch(where, {method:'POST',
+    headers:{'Content-Type':'application/json'}, body: JSON.stringify(body)});
+  const out = await res.json().catch(() => ({}));
+  if(!res.ok) throw new Error(out.error || res.status);
+  return out;
+}
+const FROM = {you:'Your answer', details:'From your details',
+              saved:'Your earlier answer to this company', draft:'Draft, read it before it goes out',
+              file:'Attached'};
+function status(q){
+  const bits = q.issues.map(i => i.why);
+  if(q.note) bits.push(q.note);
+  const warn = bits.length > 0 || (!q.from && q.required);
+  const first = FROM[q.from] || (q.required ? 'Left for you' : 'Optional, left empty');
+  const words = q.open && q.answer ? ' · ' + q.answer.trim().split(/\\s+/).length + ' words' : '';
+  return [first + words + (bits.length ? '. ' + bits.join('. ') : ''), warn];
+}
+function control(q, n){
+  const at = `id="f${n}" data-n="${n}"` + (served ? '' : ' disabled');
+  if(q.kind === 'file') return `<p>${q.answer ? 'The ' + esc(q.answer) + ' PDF' : 'Attach this one yourself.'}</p>`;
+  if(q.from === 'file') return '<p>The text of the cover letter</p>';
+  if(q.kind === 'group') return '<p>Fill this one in on the page.</p>';
+  if(q.kind === 'multi'){
+    const on = new Set(q.answer.split('\\n'));
+    return `<div ${at} class=ticks>` + q.options.map(o =>
+      `<label class=tick><input type=checkbox value="${safe(o)}"${on.has(o)?' checked':''}${served?'':' disabled'}><span>${esc(o)}</span></label>`).join('') + '</div>';
+  }
+  const options = q.kind === 'yesno' ? ['Yes','No'] : q.options;
+  if(q.kind === 'select' || q.kind === 'yesno'){
+    const has = options.find(o => o.toLowerCase() === q.answer.toLowerCase());
+    return `<select ${at}><option value="">Choose…</option>` + options.map(o =>
+      `<option${o===has?' selected':''}>${esc(o)}</option>`).join('') + '</select>';
+  }
+  if(q.open || q.kind === 'long') return `<textarea ${at}>${esc(q.answer)}</textarea>`;
+  return `<input type=text ${at} value="${safe(q.answer)}">`;
+}
+function fq(q, n){
+  const [text, warn] = status(q);
+  const tag = q.kind === 'multi' || q.kind === 'file' ? 'div' : 'label';
+  return `<div class=fq><${tag} class=q${tag==='label' ? ` for="f${n}"` : ''}>${esc(q.label)}`
+    + `${q.required ? '' : ' <i>optional</i>'}${q.years ? ' <i>· may be used as a filter</i>' : ''}</${tag}>`
+    + control(q, n) + `<span class="st${warn?' warn':''}" id="s${n}">${esc(text)}</span></div>`;
+}
+function formLead(f){
+  const drafts = f.rows.filter(q => q.from === 'draft').length;
+  const bits = [];
+  if(drafts) bits.push(drafts + (drafts === 1 ? ' draft' : ' drafts') + ' to read');
+  bits.push(f.yours ? f.yours + ' left for you' : 'nothing required is left');
+  return bits.join(', ');
+}
+function formHtml(r){
+  const f = r.form;
+  if(!f) return '<div class=card><p class=empty>The form has not been read yet. Run '
+    + '<code>python -m autoapply forms</code>. It covers every system here except Workday, which wants an account first.</p></div>';
+  if(!f.rows.length) return `<div class="card flag"><h3>${f.closed ? 'This job looks closed' : 'The form could not be read'}</h3><p>${esc(f.error)}</p></div>`;
+  const all = f.rows.map((q,n) => [q,n]);
+  const open = all.filter(([q]) => q.open);
+  const mine = all.filter(([q]) => !q.open && (!q.from || q.from === 'you') && q.required);
+  const done = all.filter(([q]) => !q.open && q.from && q.from !== 'you');
+  const spare = all.filter(([q]) => !q.open && !q.required && (!q.from || q.from === 'you'));
+  const group = (name, rows) => rows.length
+    ? `<h2 class=fgroup>${name}</h2>` + rows.map(([q,n]) => fq(q,n)).join('') : '';
+  const fold = (name, rows) => rows.length
+    ? `<details class=fdone><summary>${name} (${rows.length})</summary>${rows.map(([q,n]) => fq(q,n)).join('')}</details>` : '';
+  return `${f.closed ? '<div class="card flag"><h3>This job looks closed</h3><p>'+esc(f.error)+'</p></div>' : ''}
+    ${f.no_ai ? '<div class="card flag"><h3>No AI-written answers</h3><p>This form asks for answers in your own words, so nothing was drafted.</p></div>' : ''}
+    <div class=fhead><p class=lead id=flead>${formLead(f)}</p>
+      <button class="btn pri" id=fillit${served && !f.closed ? '' : ' disabled'}>Fill in the form</button></div>
+    ${f.note ? '<p class=empty>'+esc(f.note)+'</p>' : ''}
+    <span class=save id=fsaved>${served ? 'Opens a browser window on this Mac. You check it and submit it.'
+      : 'Run `python -m autoapply dashboard --serve` to edit answers and fill in the form.'}</span>
+    ${group('Written answers', open)}${group('Only you can answer', mine)}
+    ${fold('Filled in for you', done)}${fold('Optional', spare)}`;
+}
+function wireForm(r){
+  const f = r.form, tell = (m, warn) => { const el = document.getElementById('fsaved');
+    if(el){ el.textContent = m; el.className = warn ? 'save warn' : 'save'; } };
+  if(!f || !f.rows.length || !served) return;
+  document.querySelectorAll('.fq [data-n]').forEach(el => {
+    const n = +el.dataset.n, id = f.rows[n].id;
+    let timer, last = null;
+    const read = () => el.classList.contains('ticks')
+      ? [...el.querySelectorAll('input:checked')].map(b => b.value).join('\\n') : el.value;
+    const send = async () => {
+      clearTimeout(timer);
+      const value = read();
+      if(value === last) return;
+      last = value;
+      try {
+        const out = await post('answer', {key: r.key, id, answer: value});
+        r.form = out.form;
+        if(data[cur] !== r || tab !== 'form') return;
+        r.form.rows.forEach((q, k) => { const s = document.getElementById('s'+k);
+          if(!s) return; const [t, w] = status(q); s.textContent = t; s.className = w ? 'st warn' : 'st';
+          const c = document.getElementById('f'+k);     // the same question, asked twice
+          if(k !== n && c && c !== document.activeElement && 'value' in c) c.value = q.answer; });
+        document.getElementById('flead').textContent = formLead(r.form);
+        tell('Saved');
+      } catch(e){ last = null; tell('Not saved: ' + e.message, 1); }
+    };
+    if(el.matches('select,.ticks')) el.onchange = send;
+    else { const was = el.value; last = was;
+      el.oninput = () => { clearTimeout(timer); tell('…'); timer = setTimeout(send, 700); };
+      el.onblur = send; }
+  });
+  const go = document.getElementById('fillit');
+  go.onclick = async () => {
+    // A box still being typed in is saved first, or the window opens without it.
+    if(document.activeElement && document.activeElement.blur) document.activeElement.blur();
+    go.disabled = true; tell('Opening the form…');
+    await new Promise(ok => setTimeout(ok, 500));
+    try {
+      const out = await post('fill', {key: r.key});
+      tell(out.already ? 'That form is already open in a window.'
+        : out.ok ? 'A browser window is filling it in. Check it, then submit it there.'
+        : 'It could not start. The reason is in the terminal running the dashboard.', !out.ok);
+    } catch(e){ tell('It could not start: ' + e.message, 1); }
+    go.disabled = false;
+  };
+}
+function showDetails(){
+  document.querySelectorAll('.x').forEach(b => b.classList.toggle('on', b.id === 'mydetails'));
+  document.getElementById('pane').innerHTML = '<div class=phead>' + BACK
+    + '<h1>Your details</h1><div class=sub>Used to fill in every form. Kept on this Mac only. '
+    + 'Anything left blank stays blank on the form.</div></div><div class=pbody>'
+    + details.map((d,n) => `<div class=fq><label class=q for="d${n}">${esc(d.name)}`
+      + `${d.hint ? ' <i>' + esc(d.hint) + '</i>' : ''}</label>`
+      + `<input type=text id="d${n}" value="${safe(d.value)}" autocomplete=off></div>`).join('')
+    + '<span class=save id=dsaved></span></div>';
+  details.forEach((d,n) => { const el = document.getElementById('d'+n);
+    el.onchange = async () => { const s = document.getElementById('dsaved');
+      try { const out = await post('details', {[d.key]: el.value});
+        d.value = el.value;
+        data.forEach(r => { if(r.key in out.forms) r.form = out.forms[r.key]; });
+        s.textContent = d.name + ' saved'; s.className = 'save';
+      } catch(e){ s.textContent = 'Not saved: ' + e.message; s.className = 'save warn'; } }; });
+  toPane();
 }
 
 // ---------- phone: list, then role, then back ----------
@@ -660,6 +914,21 @@ const q = document.getElementById('q');
 q.oninput = () => { qs = q.value.trim().toLowerCase(); buildList(); paint(); };
 document.getElementById('sort').onchange = e => {
   sortBy = e.target.value; buildList(); reveal(); };
+let listOpen = '';                     // which of the lists below is showing
+function setWhere(w){
+  where = w; open = w ? 'all' : null;
+  buildList();
+  if(listOpen) showList(listOpen); else paint();
+}
+document.getElementById('where').onchange = e => setWhere(e.target.value);
+const groupEl = document.getElementById('group');
+if(![...groupEl.options].some(o => o.value === groupBy)) groupBy = 'level';
+groupEl.value = groupBy;
+groupEl.onchange = () => {
+  groupBy = groupEl.value; open = where ? 'all' : null;
+  try { localStorage.setItem('autoapply-group', groupBy); } catch(e){}
+  buildList(); paintList(); reveal();
+};
 
 function step(d){
   // Walk the list as it is shown, opening a folded level on the way in.
@@ -681,7 +950,7 @@ document.addEventListener('keydown', e => {
   if(e.key === 'k' || e.key === 'ArrowUp'){ e.preventDefault(); step(-1); }
   if(e.key === 'o' && data[cur]) window.open(data[cur].url, '_blank');
   if(e.key === 'a' && data[cur]) toggleApplied(cur);
-  if(e.key >= '1' && e.key <= '5'){ tab = TABS[+e.key - 1]; paint(); }
+  if(e.key >= '1' && e.key <= '6'){ tab = TABS[+e.key - 1]; paint(); }
 });
 
 // ---------- the lists that are not tailored roles ----------
@@ -702,17 +971,34 @@ const LISTS = {
 };
 const link = (u, t) => /^https?:/.test(u||'')
   ? {html:'<a href="'+safe(u)+'" target=_blank rel=noopener>'+safe(t)+'</a>'} : t;
-document.querySelectorAll('.x').forEach(el => el.onclick = () => {
-  const [name, why, heads, cells] = LISTS[el.dataset.x];
-  document.querySelectorAll('.x').forEach(b => b.classList.toggle('on', b === el));
+if(details.length){
+  let xs = document.querySelector('.xs');
+  if(!xs){ xs = document.createElement('div'); xs.className = 'xs';
+           document.getElementById('list').append(xs); }
+  const b = document.createElement('button'); b.className = 'x'; b.id = 'mydetails';
+  const blank = details.filter(d => !d.value && d.hint !== 'optional').length;
+  b.innerHTML = 'Your details<span class=n>' + (blank ? blank + ' blank' : '') + '</span>';
+  b.onclick = showDetails; xs.prepend(b);
+}
+function showList(key){
+  const [name, why, heads, cells] = LISTS[key];
+  // The place filter reaches these too, where the rows say where they are.
+  const all = lists[key], placed = !!where && all.some(r => r.places);
+  const rows = placed ? all.filter(atPlace) : all;
+  listOpen = key;
+  document.querySelectorAll('.x').forEach(b => b.classList.toggle('on', b.dataset.x === key));
   document.getElementById('pane').innerHTML = '<div class=phead>' + BACK + '<h1>' + name
-    + '</h1><div class=sub>' + why + '</div></div><div class=pbody><table class=lt><tr>'
+    + '</h1><div class=sub>' + why + (placed ? ' Showing ' + rows.length + ' of '
+      + all.length + ', ' + esc(whereText()) + '.' : '')
+    + '</div></div><div class=pbody><table class=lt><tr>'
     + heads.map(h => '<th>'+h+'</th>').join('') + '</tr>'
-    + lists[el.dataset.x].map(r => '<tr>' + cells(r).map(c =>
+    + rows.map(r => '<tr>' + cells(r).map(c =>
         (c && c.html ? '<td>' + c.html
           : '<td' + (String(c).length < 12 ? ' class=short' : '') + '>' + safe(c)) + '</td>').join('') + '</tr>').join('')
     + '</table></div>';
-  toPane();
+}
+document.querySelectorAll('.x[data-x]').forEach(el => el.onclick = () => {
+  showList(el.dataset.x); toPane();
 });
 
 buildList();
@@ -770,7 +1056,10 @@ EMPTY = ('<div class=none>Nothing in the queue. Run '
          '<code>python -m autoapply tailor --all</code>.</div>')
 
 SORTS = [("best", "Best first"), ("newest", "Newest posting"),
-         ("oldest", "Oldest posting"), ("company", "Company A–Z")]
+         ("oldest", "Oldest posting"), ("company", "Company A–Z"),
+         ("place", "Location A–Z")]
+
+GROUP_BY = [("level", "By level"), ("country", "By country"), ("city", "By city")]
 
 def _options(pairs: List[tuple], chosen: str) -> str:
     return "".join(
@@ -790,11 +1079,14 @@ def render(roles: List[dict], when: datetime | None = None,
         for k, name in (("hand", "Check by hand"), ("old", "Too old"),
                         ("companies", "New companies"),
                         ("rules", "Suggested rules")) if lists[k])
+    for k in ("hand", "old"):
+        lists[k] = [dict(r, places=places(r.get("location"))) for r in lists[k]]
     roles = [dict(r, ready=r.get("ready", _ready(r)),
                   gaps=[_you(g) for g in r.get("gaps") or []],
                   reasoning=_you(r.get("reasoning", "")),
                   letter_issues=r.get("letter_issues") or [],
                   band=r.get("band") or "",
+                  places=places(r.get("location")),
                   applied=bool(r.get("applied")),
                   comment=r.get("comment") or "")
              for r in roles]
@@ -817,6 +1109,10 @@ def render(roles: List[dict], when: datetime | None = None,
         aria-label="Search company, role or place" autocomplete=off spellcheck=false>
       <select id=sort aria-label="Sort">{_options(SORTS, "best")}</select>
     </div>
+    <div class=ctrls>
+      <select id=where aria-label="Show roles in"><option value="">Anywhere</option></select>
+      <select id=group aria-label="Group">{_options(GROUP_BY, "level")}</select>
+    </div>
   </div>
   <div id=rows>{'' if roles else EMPTY}</div>
   {f'<div class=xs>{side}</div>' if side else ''}
@@ -825,13 +1121,16 @@ def render(roles: List[dict], when: datetime | None = None,
 <script>
 const data = {payload};
 const live = null;
+const liveForms = null;
+const details = [];
 const lists = {_payload(lists)};
 {JS}
 </script>
 </body></html>"""
 
 
-def served_page(page: str, notes: dict) -> str:
+def served_page(page: str, notes: dict, forms: dict | None = None,
+                details: list | None = None) -> str:
     """The page as the server sends it: light, and up to date.
 
     Over http each PDF is fetched when its tab is opened, so the bytes that a
@@ -840,8 +1139,15 @@ def served_page(page: str, notes: dict) -> str:
     sent on the phone would still be waiting on the laptop.
     """
     page = re.sub(r'"((?:letter_)?pdf_b64)": "[^"]+"', r'"\1": "served"', page)
-    return page.replace("const live = null;",
-                        f"const live = {_payload(notes)};", 1)
+    # Split once, at the script's own first lines: an answer he typed could
+    # hold any text, the placeholders included.
+    for name, value in (("details = []", ("details", details)),
+                        ("liveForms = null", ("liveForms", forms)),
+                        ("live = null", ("live", notes))):
+        if value[1] is not None:
+            page = page.replace(f"\nconst {name};",
+                                f"\nconst {value[0]} = {_payload(value[1])};", 1)
+    return page
 
 
 def collect(folder: Path, limit: int = 14000) -> dict:

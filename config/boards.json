@@ -6,48 +6,48 @@
       "source": "ashby",
       "display_name": "1Password",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "2k",
       "source": "greenhouse",
       "enabled": true,
       "display_name": "2K",
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "NPX",
       "source": "ashby",
       "display_name": "NPX",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "Superhuman Platform Inc",
       "source": "ashby",
       "display_name": "Superhuman",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "abcellera",
       "source": "greenhouse",
       "display_name": "AbCellera",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "achievers",
       "source": "lever",
       "display_name": "Achievers",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "ada",
@@ -60,22 +60,22 @@
       "source": "ashby",
       "display_name": "AeroVect",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "affinity",
       "source": "ashby",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "affirm",
       "source": "greenhouse",
       "display_name": "Affirm",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "alsglobal",
@@ -91,45 +91,45 @@
       "source": "lever",
       "display_name": "AltaML",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "amazon",
       "source": "breezy",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "amii",
       "source": "bamboohr",
       "display_name": "Amii",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "amplitude",
       "source": "ashby",
       "display_name": "Amplitude",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "anthropic",
       "source": "greenhouse",
       "display_name": "Anthropic",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "aon3d",
       "source": "greenhouse",
       "display_name": "AON3D",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "aperaaiinc",
@@ -141,8 +141,8 @@
       "token": "applied",
       "source": "ashby",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23",
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24",
       "display_name": "Applied Intuition"
     },
     {
@@ -150,37 +150,37 @@
       "source": "bamboohr",
       "enabled": true,
       "display_name": "Arcadion",
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "arcteryx.com",
       "source": "lever",
       "display_name": "ARC\u2019TERYX",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "artefact",
       "source": "greenhouse",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "asana",
       "source": "greenhouse",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "ashby",
       "source": "ashby",
       "display_name": "Ashby",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "autodesk",
@@ -196,8 +196,8 @@
       "source": "ashby",
       "display_name": "Baseten",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "bb",
@@ -222,22 +222,22 @@
       "source": "ashby",
       "display_name": null,
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "bhvr",
       "source": "lever",
       "display_name": "Behaviour Interactive",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "blackpoint cyber",
       "source": "ashby",
       "enabled": true,
       "display_name": "Blackpoint Cyber",
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "bmo",
@@ -252,37 +252,37 @@
       "token": "bosonai",
       "source": "lever",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "bpmcpa",
       "source": "lever",
       "display_name": "BPM",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "bree",
       "source": "ashby",
       "display_name": "Bree",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "brex",
       "source": "greenhouse",
       "display_name": "Brex",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "caa",
       "source": "bamboohr",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "cadence",
@@ -299,13 +299,13 @@
       "source": "greenhouse",
       "display_name": "Canonical",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "capgemini",
       "source": "breezy",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "capitalone",
@@ -321,30 +321,30 @@
       "source": "greenhouse",
       "display_name": "Carta",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "censys",
       "source": "greenhouse",
       "display_name": "Censys",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "centraprise",
       "source": "smartrecruiters",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "cerebras",
       "source": "ashby",
       "display_name": "Cerebras",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "cgf",
@@ -382,15 +382,15 @@
       "source": "ashby",
       "enabled": true,
       "display_name": "Clarity",
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "clickhouse",
       "source": "ashby",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23",
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24",
       "display_name": "ClickHouse"
     },
     {
@@ -407,21 +407,21 @@
       "token": "cloud9",
       "source": "greenhouse",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "coast",
       "source": "greenhouse",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "cohere",
       "source": "ashby",
       "display_name": "Cohere",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "compass",
@@ -433,8 +433,8 @@
       "token": "contactmonkey",
       "source": "greenhouse",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "copperleaf",
@@ -446,84 +446,84 @@
       "token": "covergenius",
       "source": "bamboohr",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "cresta",
       "source": "greenhouse",
       "display_name": "Cresta",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "d2l",
       "source": "greenhouse",
       "display_name": null,
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "d3security",
       "source": "bamboohr",
       "display_name": "D3 Security",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "darkvision",
       "source": "rippling",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "databricks",
       "source": "greenhouse",
       "display_name": null,
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "dfx5hq",
       "source": "bamboohr",
       "enabled": true,
       "display_name": "DFX5",
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "dialpad",
       "source": "greenhouse",
       "display_name": null,
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "didero",
       "source": "ashby",
       "display_name": "Didero",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "diligentcorporation",
       "source": "greenhouse",
       "enabled": true,
       "display_name": "Diligent",
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "disco",
       "source": "ashby",
       "display_name": "Disco AI",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "djeholdings",
@@ -540,144 +540,144 @@
       "source": "greenhouse",
       "display_name": "DoorDash",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "dropbox",
       "source": "greenhouse",
       "display_name": "Dropbox",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "drweng",
       "source": "greenhouse",
       "display_name": "DRW",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "ed",
       "source": "bamboohr",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "elastic",
       "source": "greenhouse",
       "display_name": "Elastic",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "ema",
       "source": "ashby",
       "display_name": "Ema",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "embedded",
       "source": "greenhouse",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "epicgames",
       "source": "greenhouse",
       "display_name": "Epic Games",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "epoch-ai",
       "source": "lever",
       "display_name": "Epoch AI",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "eqbank",
       "source": "lever",
       "display_name": "EQ Bank",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "evismart",
       "source": "greenhouse",
       "enabled": true,
       "display_name": "EviSmart",
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "exacare-ai",
       "source": "ashby",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "faire",
       "source": "greenhouse",
       "display_name": null,
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "feathery",
       "source": "ashby",
       "display_name": "Feathery",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "fellowai",
       "source": "ashby",
       "display_name": "Fellow",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "financeit",
       "source": "workable",
       "enabled": true,
       "display_name": "Financeit",
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "fivetran",
       "source": "greenhouse",
       "display_name": "Fivetran",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "flaglerhealth",
       "source": "ashby",
       "display_name": "Flagler Health",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "flexspring",
       "source": "bamboohr",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23",
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24",
       "display_name": "Flexspring"
     },
     {
@@ -685,22 +685,22 @@
       "source": "ashby",
       "display_name": "Float",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "fullscript",
       "source": "lever",
       "display_name": "Fullscript",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "garobot",
       "source": "bamboohr",
       "enabled": true,
-      "last_fetched": "2026-12-23",
+      "last_fetched": "2026-12-24",
       "last_kept": "2026-12-15"
     },
     {
@@ -708,46 +708,46 @@
       "source": "lever",
       "enabled": true,
       "display_name": "Gauntlet Networks",
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "gdmsi",
       "source": "smartrecruiters",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "generalmagic",
       "source": "ashby",
       "display_name": "General Magic",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "geniusai",
       "source": "ashby",
       "display_name": "Genius AI",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "georgian",
       "source": "ashby",
       "display_name": "Georgian",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "geotab",
       "source": "greenhouse",
       "display_name": "Geotab",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "gi",
@@ -763,95 +763,95 @@
       "source": "greenhouse",
       "display_name": "GitLab",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "godaddy",
       "source": "greenhouse",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "gomotive",
       "source": "greenhouse",
       "display_name": "Motive",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "google",
       "source": "breezy",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "gorgias",
       "source": "ashby",
       "display_name": "Gorgias",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "gradientmsp",
       "source": "bamboohr",
       "enabled": true,
       "display_name": "Gradient MSP",
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "greenhouse",
       "source": "greenhouse",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "harvey",
       "source": "ashby",
       "display_name": "Harvey",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "hcltech",
       "source": "breezy",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "health",
       "source": "bamboohr",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "heygen",
       "source": "greenhouse",
       "display_name": "HeyGen",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "hinge-health",
       "source": "ashby",
       "enabled": true,
       "display_name": "Hinge Health",
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "hootsuite",
       "source": "greenhouse",
       "display_name": "Hootsuite",
       "enabled": true,
-      "last_fetched": "2026-12-23",
+      "last_fetched": "2026-12-24",
       "last_kept": "2026-12-03"
     },
     {
@@ -859,15 +859,15 @@
       "source": "ashby",
       "display_name": "Human Computer Lab",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "icounter",
       "source": "ashby",
       "display_name": "iCOUNTER",
       "enabled": true,
-      "last_fetched": "2026-12-23",
+      "last_fetched": "2026-12-24",
       "last_kept": "2026-12-22"
     },
     {
@@ -880,44 +880,44 @@
       "token": "infosys",
       "source": "breezy",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "innodatainc",
       "source": "greenhouse",
       "enabled": true,
       "display_name": "Innodata",
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "insight",
       "source": "greenhouse",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "instacart",
       "source": "greenhouse",
       "display_name": null,
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "instalilyai",
       "source": "greenhouse",
       "display_name": "InstaLILY",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "insurityllc",
       "source": "greenhouse",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "intactfc",
@@ -931,69 +931,69 @@
       "token": "island",
       "source": "greenhouse",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "jane",
       "source": "ashby",
       "display_name": "Jane",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "jetsonhome",
       "source": "greenhouse",
       "display_name": "Jetson",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "jobber",
       "source": "ashby",
       "display_name": "Jobber",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "joinpogo",
       "source": "ashby",
       "display_name": "Pogo",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "justworks",
       "source": "greenhouse",
       "display_name": null,
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "kabam",
       "source": "lever",
       "display_name": "Kabam",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "kaseya",
       "source": "greenhouse",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "kepler",
       "source": "lever",
       "display_name": "Kepler Communications",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "kinaxis",
@@ -1006,30 +1006,30 @@
       "source": "ashby",
       "enabled": true,
       "display_name": "Klue",
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "konradgroup",
       "source": "greenhouse",
       "display_name": "Konrad",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "kpmg",
       "source": "lever",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "later",
       "source": "greenhouse",
       "display_name": "Later",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "layerzerolabs",
@@ -1042,31 +1042,31 @@
       "token": "lorven-technologies",
       "source": "breezy",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "lyft",
       "source": "greenhouse",
       "display_name": "Lyft",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "magnetforensics",
       "source": "lever",
       "display_name": "Magnet Forensics",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "maintainx",
       "source": "ashby",
       "display_name": "MaintainX",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "manulife",
@@ -1080,8 +1080,8 @@
       "token": "maximizer",
       "source": "greenhouse",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "mechanicalorchard",
@@ -1096,20 +1096,20 @@
       "source": "greenhouse",
       "display_name": "Mercury",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "microsoft",
       "source": "breezy",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "mindrobotics",
       "source": "ashby",
       "enabled": true,
-      "last_fetched": "2026-12-23",
+      "last_fetched": "2026-12-24",
       "last_kept": "2026-12-20"
     },
     {
@@ -1117,23 +1117,23 @@
       "source": "lever",
       "display_name": "Mirego",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "mogo",
       "source": "jazzhr",
       "enabled": true,
       "display_name": "Orion Digital",
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "momentenergy",
       "source": "greenhouse",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23",
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24",
       "display_name": "Moment Energy"
     },
     {
@@ -1141,8 +1141,8 @@
       "source": "greenhouse",
       "display_name": null,
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "motorolasolutions",
@@ -1159,23 +1159,23 @@
       "source": "greenhouse",
       "display_name": "Mozilla",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "mycroft",
       "source": "ashby",
       "display_name": "Mycroft",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "narvar",
       "source": "greenhouse",
       "display_name": "Narvar",
       "enabled": true,
-      "last_fetched": "2026-12-23",
+      "last_fetched": "2026-12-24",
       "last_kept": "2026-12-03"
     },
     {
@@ -1183,8 +1183,8 @@
       "source": "ashby",
       "display_name": "Neo Financial",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "neurohire-dot-a-i",
@@ -1197,8 +1197,8 @@
       "source": "ashby",
       "display_name": "Numerixs",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "nutanix",
@@ -1211,83 +1211,83 @@
       "source": "greenhouse",
       "display_name": "Okta",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "omnimed",
       "source": "bamboohr",
       "display_name": "Omnimed",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "openai",
       "source": "ashby",
       "display_name": "OpenAI",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "opendoor",
       "source": "rippling",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "opentable",
       "source": "greenhouse",
       "display_name": "OpenTable",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "orbital",
       "source": "ashby",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "pagerduty",
       "source": "greenhouse",
       "display_name": "PagerDuty",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "pdf",
       "source": "rippling",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "penninteractive",
       "source": "greenhouse",
       "display_name": "PENN Interactive",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "periodic-labs",
       "source": "ashby",
       "display_name": "Periodic Labs",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "perplexity",
       "source": "ashby",
       "display_name": "Perplexity",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "pfg",
@@ -1316,15 +1316,15 @@
       "source": "greenhouse",
       "display_name": "Pinterest",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "pixieset",
       "source": "breezy",
       "display_name": "Pixieset",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "planview",
@@ -1337,96 +1337,96 @@
       "source": "ashby",
       "display_name": "Plotly",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "pointclickcare",
       "source": "lever",
       "display_name": "PointClickCare",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "policyme",
       "source": "lever",
       "display_name": "PolicyMe",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "porter",
       "source": "greenhouse",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "pragmatike",
       "source": "ashby",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "premier",
       "source": "breezy",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "procogia",
       "source": "greenhouse",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "prolucid-technologies",
       "source": "workable",
       "enabled": true,
       "display_name": "Prolucid Technologies",
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "prospect",
       "source": "bamboohr",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "pwc",
       "source": "breezy",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "quadbridge",
       "source": "greenhouse",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "quandri",
       "source": "lever",
       "display_name": "Quandri",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "quora",
       "source": "ashby",
       "display_name": "Quora",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "raasinfotek",
       "source": "smartrecruiters",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "rakuten",
@@ -1441,7 +1441,7 @@
       "source": "ashby",
       "display_name": "Ramp",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "rbc",
@@ -1458,22 +1458,22 @@
       "source": "greenhouse",
       "display_name": "Reddit",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "relayfi",
       "source": "ashby",
       "display_name": "Relay",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "remarcable",
       "source": "bamboohr",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "remitly",
@@ -1490,8 +1490,14 @@
       "source": "ashby",
       "display_name": "Render",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
+    },
+    {
+      "token": "rivaltechnologies",
+      "source": "greenhouse",
+      "enabled": true,
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "rivian",
@@ -1504,51 +1510,51 @@
       "source": "ashby",
       "display_name": "Rivian and Volkswagen Group Technologies",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "robinhood",
       "source": "greenhouse",
       "display_name": "Robinhood",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "roblox",
       "source": "greenhouse",
       "display_name": "Roblox",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "robotsandpencils",
       "source": "greenhouse",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "rocscience",
       "source": "bamboohr",
       "display_name": "Rocscience",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "royal",
       "source": "bamboohr",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "sales",
       "source": "rippling",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "salesforce",
@@ -1565,55 +1571,55 @@
       "source": "greenhouse",
       "display_name": "Samsara",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "sanctuary",
       "source": "ashby",
       "display_name": "Sanctuary AI",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "sardine",
       "source": "ashby",
       "display_name": "Sardine",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "scalepad",
       "source": "bamboohr",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "scout",
       "source": "ashby",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "scribdinc",
       "source": "ashby",
       "enabled": true,
       "display_name": "Scribd, Inc.",
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "searchapi",
       "source": "ashby",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "securityscorecard",
       "source": "greenhouse",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "semios",
@@ -1626,7 +1632,7 @@
       "source": "ashby",
       "enabled": true,
       "display_name": "Serve Robotics",
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "shopify",
@@ -1639,59 +1645,66 @@
       "source": "lever",
       "display_name": "ShyftLabs",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "sierra",
       "source": "ashby",
       "display_name": "Sierra",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
+    },
+    {
+      "token": "skyboxlabs",
+      "source": "lever",
+      "enabled": true,
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "smart",
       "source": "smartrecruiters",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "snowflake",
       "source": "ashby",
       "display_name": "Snowflake",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "software-engineer",
       "source": "rippling",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "solink",
       "source": "ashby",
       "display_name": "Solink",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "sonypicturesimageworks",
       "source": "greenhouse",
       "display_name": "Sony Pictures Imageworks",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "sophos",
       "source": "ashby",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23",
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24",
       "display_name": "Sophos"
     },
     {
@@ -1699,58 +1712,58 @@
       "source": "bamboohr",
       "display_name": "Spring Technology",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "sps",
       "source": "bamboohr",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "stackadapt",
       "source": "greenhouse",
       "enabled": true,
       "display_name": "StackAdapt",
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "stripe",
       "source": "greenhouse",
       "display_name": "Stripe",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "super.com",
       "source": "ashby",
       "display_name": "Super.com",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "tailscale",
       "source": "greenhouse",
       "display_name": "Tailscale",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "tantalussystems",
       "source": "bamboohr",
       "display_name": "Tantalus Systems",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "tata-consultancy-services",
       "source": "breezy",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "td",
@@ -1772,50 +1785,50 @@
       "source": "lever",
       "display_name": "Telesat",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "telus-digital",
       "source": "ashby",
       "display_name": "TELUS Digital",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "tempo-io",
       "source": "ashby",
       "display_name": "Tempo",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "temporal",
       "source": "ashby",
       "display_name": "Temporal",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "tenstorrent",
       "source": "greenhouse",
       "display_name": "Tenstorrent",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "thales",
       "source": "smartrecruiters",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "thinkific",
       "source": "greenhouse",
       "display_name": null,
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "thomsonreuters",
@@ -1830,47 +1843,47 @@
       "source": "greenhouse",
       "display_name": "ThoughtExchange",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "thumbtack",
       "source": "ashby",
       "enabled": true,
       "display_name": "Thumbtack",
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "tigera",
       "source": "greenhouse",
       "display_name": "Tigera",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "tobogganlabs",
       "source": "greenhouse",
       "display_name": "TobogganLabs",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "torcrobotics",
       "source": "greenhouse",
       "display_name": "Torc Robotics",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "trulioo",
       "source": "ashby",
       "display_name": null,
       "enabled": true,
-      "last_fetched": "2026-12-23",
+      "last_fetched": "2026-12-24",
       "last_kept": "2026-12-20"
     },
     {
@@ -1878,88 +1891,88 @@
       "source": "greenhouse",
       "display_name": "Twilio",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "unbounce",
       "source": "greenhouse",
       "display_name": "Unbounce",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "university",
       "source": "greenhouse",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "universityhealthnetwork",
       "source": "smartrecruiters",
       "enabled": true,
       "display_name": "University Health Network",
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "upgrade",
       "source": "greenhouse",
       "enabled": true,
-      "last_fetched": "2026-12-23",
+      "last_fetched": "2026-12-24",
       "last_kept": "2026-12-14"
     },
     {
       "token": "upstart",
       "source": "greenhouse",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "valnetconcept",
       "source": "jazzhr",
       "enabled": true,
       "display_name": "Valnet Freelance",
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "valsoft-corp",
       "source": "workable",
       "enabled": true,
       "display_name": "Valsoft",
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "variationalai",
       "source": "bamboohr",
       "display_name": "Variational AI",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "veeda-ai",
       "source": "ashby",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "veeva",
       "source": "lever",
       "display_name": "Veeva",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "velora",
       "source": "greenhouse",
       "display_name": "Velora",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "vhr-orbis",
@@ -1980,35 +1993,35 @@
       "token": "virtusa",
       "source": "breezy",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "visier",
       "source": "ashby",
       "display_name": null,
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "vysystems",
       "source": "smartrecruiters",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "waabi",
       "source": "lever",
       "display_name": "Waabi",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "wayve",
       "source": "ashby",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23",
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24",
       "display_name": "Wayve"
     },
     {
@@ -2016,14 +2029,14 @@
       "source": "ashby",
       "display_name": "Wealthsimple",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "weave",
       "source": "ashby",
       "enabled": true,
-      "last_fetched": "2026-12-23",
+      "last_fetched": "2026-12-24",
       "last_kept": "2026-12-20"
     },
     {
@@ -2040,8 +2053,8 @@
       "source": "jazzhr",
       "enabled": true,
       "display_name": "WELLSTAR Technologies",
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "workday",
@@ -2050,31 +2063,31 @@
       "enabled": true,
       "host": "workday.wd5.myworkdayjobs.com",
       "site": "Workday",
-      "last_fetched": "2026-12-21",
-      "last_kept": "2026-12-21"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "workstream",
       "source": "greenhouse",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "xero",
       "source": "ashby",
       "enabled": true,
       "display_name": "Xero",
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "xsolla",
       "source": "lever",
       "display_name": "Xsolla",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     },
     {
       "token": "yelp",
@@ -2086,15 +2099,15 @@
       "token": "you",
       "source": "bamboohr",
       "enabled": true,
-      "last_fetched": "2026-12-23"
+      "last_fetched": "2026-12-24"
     },
     {
       "token": "zip",
       "source": "ashby",
       "display_name": "Zip",
       "enabled": true,
-      "last_fetched": "2026-12-23",
-      "last_kept": "2026-12-23"
+      "last_fetched": "2026-12-24",
+      "last_kept": "2026-12-24"
     }
   ],
   "title_prefilter": {

@@ -35,6 +35,7 @@ import logging
 import json
 import re
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Optional
@@ -1021,6 +1022,24 @@ def main(argv: list[str] | None = None) -> int:
 
 
 
+    fo = sub.add_parser("forms", parents=[shared],
+                        help="read the application forms and draft the answers")
+    fo.add_argument("--company")
+    fo.add_argument("--title")
+    fo.add_argument("--limit", type=int, default=0)
+    fo.add_argument("--redraft", action="store_true",
+                    help="draft again, except where you wrote your own answer")
+    fo.add_argument("--no-draft", action="store_true", dest="no_draft",
+                    help="read the questions only, with no model call")
+    fo.set_defaults(func=cmd_forms)
+
+    fi = sub.add_parser("fill", parents=[shared],
+                        help="fill one form in a browser window; you submit it")
+    fi.add_argument("--company")
+    fi.add_argument("--title")
+    fi.add_argument("--folder", help="the role's folder name")
+    fi.set_defaults(func=cmd_fill)
+
     ck = sub.add_parser("check", parents=[shared],
                         help="inspect what nothing else checks: the evidence "
                              "inventory, the skills lines, or the critic "
@@ -1607,6 +1626,12 @@ def cmd_queue(args: argparse.Namespace) -> int:
     return 0
 
 
+def details_view(now: dict) -> list:
+    from .details import FIELDS
+    return [{"key": k, "name": n, "hint": h, "value": str(now.get(k) or "")}
+            for k, n, h in FIELDS]
+
+
 def cmd_dashboard(args: argparse.Namespace) -> int:
     """Write applications/dashboard.html for working the queue."""
     from .dashboard import collect, render
@@ -1622,6 +1647,8 @@ def cmd_dashboard(args: argparse.Namespace) -> int:
     from .feedback import Feedback
     store = Feedback(DATA_DIR / "feedback.json")
 
+    from . import details
+    mine = details.load()
     roles = []
     for row, judged, folder in collected:
         note = vault / slug(row.company, row.title)
@@ -1649,6 +1676,7 @@ def cmd_dashboard(args: argparse.Namespace) -> int:
             "reasoning": judged.get("reasoning", ""),
             "first": judged.get("first_responsibility", ""),
             "gaps": row.gaps[:6], "body": row.body_text[:9000],
+            "form": form_view(folder, mine),
         }, **collect(folder)))
 
     out = paths["resume_out_dir"] / "dashboard.html"
@@ -1699,6 +1727,17 @@ def cmd_dashboard(args: argparse.Namespace) -> int:
 
     store = Feedback(DATA_DIR / "feedback.json")
     lock = threading.Lock()          # one request at a time touches the notes
+    windows: dict = {}               # the form windows opened from the page
+
+    def tailored() -> list:
+        """Every role folder there is now, not when the server started.
+
+        The daily run adds roles while the page is being served. Going by the
+        list from startup, a role tailored this morning was shown on the page
+        and then refused with "no such role".
+        """
+        return sorted(d.name for d in out.parent.iterdir()
+                      if (d / "Ervin_Samuel_resume.tex").is_file())
 
     class Handler(http.server.SimpleHTTPRequestHandler):
         """The static page, plus one endpoint that writes what he types.
@@ -1721,7 +1760,11 @@ def cmd_dashboard(args: argparse.Namespace) -> int:
             with lock:
                 store.load()
                 notes = {k: asdict(v) for k, v in store.notes.items()}
-            body = served_page(out.read_text(), notes).encode()
+                now = details.load()
+                forms_now = {k: form_view(out.parent / k, now)
+                             for k in tailored()}
+            body = served_page(out.read_text(), notes, forms_now,
+                               details_view(now)).encode()
             self.send_response(200)
             self.send_header("Content-Type", "text/html; charset=utf-8")
             self.send_header("Content-Length", str(len(body)))
@@ -1729,7 +1772,81 @@ def cmd_dashboard(args: argparse.Namespace) -> int:
             self.end_headers()
             self.wfile.write(body)
 
+        def _reply(self, code: int, data: dict) -> None:
+            body = json.dumps(data).encode()
+            self.send_response(code)
+            self.send_header("Content-Type", "application/json")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+
+        def _same_page(self) -> bool:
+            """Was this sent by the dashboard itself?
+
+            Another site open in the same browser can post to localhost. A
+            note can take that; opening a browser or changing his details
+            cannot, so those need the page's own origin and a JSON body.
+            """
+            from urllib.parse import urlsplit
+            origin = urlsplit(self.headers.get("Origin") or "").netloc
+            kind = (self.headers.get("Content-Type") or "").split(";")[0]
+            return (bool(origin) and origin == self.headers.get("Host")
+                    and kind.strip() == "application/json")
+
+        def _form_post(self, what: str) -> None:
+            """/answer, /details and /fill."""
+            from . import answers
+            if not self._same_page():
+                self.send_error(403)
+                return
+            try:
+                length = int(self.headers.get("Content-Length") or 0)
+                if length > 64 * 1024:
+                    raise ValueError("payload too large")
+                data = json.loads(self.rfile.read(length) or b"{}")
+                if not isinstance(data, dict):
+                    raise ValueError("not an object")
+                if what == "details":
+                    with lock:
+                        now = details.update(data)
+                        views = {k: form_view(out.parent / k, now)
+                                 for k in tailored()}
+                    self._reply(200, {"ok": True, "forms": views})
+                    return
+                key = str(data.get("key") or "")
+                if key not in tailored():
+                    raise ValueError("no such role")
+                folder = out.parent / key
+                if what == "answer":
+                    with lock:
+                        answers.write_mine(folder, str(data.get("id") or ""),
+                                           str(data.get("answer") or ""))
+                        view = form_view(folder, details.load())
+                    self._reply(200, {"ok": True, "form": view})
+                    return
+                import subprocess
+                running = windows.get(key)
+                if running is not None and running.poll() is None:
+                    self._reply(200, {"ok": True, "already": True})
+                    return
+                windows[key] = subprocess.Popen(
+                    [sys.executable, "-m", "autoapply", "fill", "--folder", key],
+                    cwd=str(Path(__file__).resolve().parent.parent))
+                # A missing package or a closed job fails at once. Say so on
+                # the page, not only in the terminal behind it.
+                try:
+                    code = windows[key].wait(timeout=4)
+                except subprocess.TimeoutExpired:
+                    code = 0
+                self._reply(200, {"ok": code == 0})
+            except (ValueError, KeyError, OSError) as exc:
+                self._reply(400, {"ok": False, "error": str(exc)[:120]})
+
         def do_POST(self):            # noqa: N802  (the stdlib's spelling)
+            what = self.path.strip("/")
+            if what in ("answer", "details", "fill"):
+                self._form_post(what)
+                return
             if self.path.rstrip("/") not in ("/feedback", "/feedback.json"):
                 self.send_error(404)
                 return
@@ -1785,6 +1902,210 @@ def cmd_dashboard(args: argparse.Namespace) -> int:
         except KeyboardInterrupt:
             print("\nstopped", file=sys.stderr)
     return 0
+
+
+def _row_for_folder(folder: str) -> Optional[dict]:
+    """The newest shortlist row a tailored folder was made from."""
+    for shortlist in sorted(DATA_DIR.glob("shortlist-*.json"), reverse=True):
+        try:
+            rows = json.loads(shortlist.read_text())
+        except (OSError, ValueError):
+            continue
+        for row in rows:
+            if role_slug(row["company"], row["title"]) == folder:
+                return row
+    return None
+
+
+def _form_rows(form: dict, details: dict) -> list:
+    """A form's questions with their answers as of now."""
+    from .answers import resolve
+    places = load_config()[2]
+    return resolve(form, details, places.is_canada(form.get("location", "")))
+
+
+def form_view(folder: Path, details: dict) -> Optional[dict]:
+    """What the dashboard shows for one role's form."""
+    from . import answers
+    form = answers.load(folder)
+    if form is None:
+        return None
+    rows = _form_rows(form, details)
+    return {"rows": rows, "source": form.get("source", ""),
+            "closed": bool(form.get("closed")), "error": form.get("error", ""),
+            "note": form.get("note", ""),
+            "no_ai": bool(form.get("no_ai")), "url": form.get("url", ""),
+            **answers.counts(rows)}
+
+
+def prepare_form(folder: Path, posting: Posting, client=None, profile: str = "",
+                 redraft: bool = False, session=None) -> dict:
+    """Read one role's form and draft its open answers. Writes form.json."""
+    from . import answers, forms, rules
+    from .describe import Cache
+    from .feedback import Feedback
+    from .letter import plain_resume
+
+    data = answers.store(folder, forms.read(posting, session), posting.company,
+                         posting.title, posting.location)
+    if data.get("error") or data["no_ai"] or client is None:
+        return data
+    drafts = data.setdefault("drafts", {})
+    todo = [q["id"] for q in data["questions"] if answers.is_open(q)
+            and (redraft or q["id"] not in drafts)
+            and not data["mine"].get(q["id"])]
+    if not todo:
+        return data
+    from . import cost
+    cost.set_label(folder.name)
+    body = Cache(DATA_DIR / "descriptions").get(posting)
+    tex = folder / "Ervin_Samuel_resume.tex"
+    letter = folder / "cover-letter.txt"
+    store = Feedback(DATA_DIR / "feedback.json")
+    notes = rules.prompt_block(store.get(folder.name).comment,
+                               rules.suggest(DATA_DIR, store.comments()))
+    new = answers.draft(
+        data, posting.company, posting.title, body.text if body else "",
+        profile, plain_resume(tex.read_text()) if tex.exists() else "",
+        letter.read_text() if letter.exists() else "", client, notes, only=todo)
+    # Read again: he may have typed an answer while the model was writing.
+    data = answers.load(folder) or data
+    data.setdefault("drafts", {}).update(new)
+    answers.save(folder, data)
+    return data
+
+
+def cmd_forms(args: argparse.Namespace) -> int:
+    """Read the application forms of tailored roles and draft the answers."""
+    from . import answers, forms
+    from .fetch import _session
+    from .judge import WRITE_MODEL, explain_model_error, load_profile
+
+    queue, stats, _ = collect_queue(quiet=True)
+    if "error" in stats:
+        print(f"error: {stats['error']}", file=sys.stderr)
+        return 2
+    todo, other = [], {}
+    for row, _judged, folder in queue:
+        if row.applied:
+            continue
+        if args.company and args.company.lower() not in row.company.lower():
+            continue
+        if args.title and not title_matches(args.title, row.title):
+            continue
+        found = _row_for_folder(folder.name)
+        if found is None:
+            continue
+        posting = posting_from_row(found)
+        if posting.source not in forms.SUPPORTED:
+            other[posting.source] = other.get(posting.source, 0) + 1
+            continue
+        on_file = answers.load(folder)
+        if on_file and not (args.company or args.redraft) and not (
+                on_file.get("error") and not on_file.get("closed")) and not (
+                not on_file.get("closed")
+                and on_file.get("version", 1) < forms.VERSION):
+            # Done already, unless its drafts never arrived.
+            waiting = [q for q in on_file["questions"] if answers.is_open(q)
+                       and q["id"] not in (on_file.get("drafts") or {})
+                       and not (on_file.get("mine") or {}).get(q["id"])]
+            if not waiting or on_file.get("no_ai"):
+                continue
+        todo.append((folder, posting))
+    if other:
+        print("  not read yet: " + ", ".join(
+            f"{n} on {s}" for s, n in sorted(other.items())), file=sys.stderr)
+    if args.limit and len(todo) > args.limit:
+        print(f"  {len(todo)} forms to read: taking the first {args.limit}",
+              file=sys.stderr)
+        todo = todo[: args.limit]
+    if not todo:
+        print("no new forms to read", file=sys.stderr)
+        return 0
+
+    client, profile = None, ""
+    if not args.no_draft:
+        from .judge import _client
+        try:
+            client, profile = _client(), load_profile()
+        except RuntimeError as exc:
+            print(f"error: {exc}", file=sys.stderr)
+            return 2
+    from . import details
+    session, bad = _session(), 0
+    for i, (folder, posting) in enumerate(todo, 1):
+        print(f"[{i}/{len(todo)}] {posting.company} — {posting.title}",
+              file=sys.stderr)
+        try:
+            data = prepare_form(folder, posting, client, profile, args.redraft,
+                                session)
+        except Exception as exc:                    # noqa: BLE001
+            hint = explain_model_error(exc, WRITE_MODEL)
+            if hint:
+                print(f"\nerror: {hint}", file=sys.stderr)
+                refresh_dashboard()
+                return 2
+            print(f"    failed: {type(exc).__name__}: {str(exc)[:120]}",
+                  file=sys.stderr)
+            bad += 1
+            continue
+        if data.get("error"):
+            print(f"    {data['error']}", file=sys.stderr)
+            bad += not data.get("closed")
+            continue
+        n = answers.counts(_form_rows(data, details.load()))
+        print(f"    {n['questions']} questions, {n['drafts']} drafted, "
+              f"{n['yours']} required one(s) left for you"
+              + (f", {n['issues']} draft(s) with a problem" if n["issues"] else "")
+              + (" (asks for no AI, so nothing was drafted)"
+                 if data["no_ai"] else ""), file=sys.stderr)
+        time.sleep(0.3)
+    refresh_dashboard()
+    return 1 if bad and bad == len(todo) else 0
+
+
+def cmd_fill(args: argparse.Namespace) -> int:
+    """Open one role's form in a browser and fill it in. Never submits."""
+    from . import answers, details, fill, forms
+    from .boards import load_paths
+    out = load_paths()["resume_out_dir"]
+    if args.folder:
+        folder = out / Path(args.folder).name
+        if not (folder / answers.FILE).exists() and not folder.is_dir():
+            print(f"error: no folder {folder.name}", file=sys.stderr)
+            return 2
+    else:
+        if not args.company:
+            print("error: pass --company, or --folder", file=sys.stderr)
+            return 2
+        queue, stats, _ = collect_queue(quiet=True)
+        found = [(r, f) for r, _j, f in queue
+                 if args.company.lower() in r.company.lower()
+                 and title_matches(args.title, r.title)]
+        if len(found) != 1:
+            print(f"{len(found)} tailored roles match"
+                  + (" — add --title:" if found else ""), file=sys.stderr)
+            for r, _f in found[:10]:
+                print(f"  {r.company} — {r.title}", file=sys.stderr)
+            return 2
+        folder = found[0][1]
+    form = answers.load(folder)
+    if form is None or not form["questions"]:
+        row = _row_for_folder(folder.name)
+        if row is None:
+            print("error: this role is not in any shortlist", file=sys.stderr)
+            return 2
+        form = prepare_form(folder, posting_from_row(row))
+    if form.get("closed") or not form["questions"]:
+        print(f"error: {form.get('error') or 'no form to fill'}", file=sys.stderr)
+        return 2
+    if form["source"] not in fill.WRITERS:
+        print(f"error: no form filling for {form['source']} yet", file=sys.stderr)
+        return 2
+    done = fill.run(form["url"], form["source"],
+                    _form_rows(form, details.load()), folder,
+                    note=form.get("note", ""))
+    return 0 if done is not None and not done.error else 2
 
 
 def _company_for_folder(folder: str) -> str:

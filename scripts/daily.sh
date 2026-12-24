@@ -78,6 +78,10 @@ if ! python -m autoapply tailor --all --new-only --verdict apply,long_shot \
     say "tailor finished with errors — see above"
 fi
 
+# The forms of what was just tailored, with the open questions drafted. Not
+# fatal: a role without its form can still be sent by hand.
+python -m autoapply forms --limit 15 >> "$LOG" 2>&1 || say "forms failed"
+
 # The queue is what he reads when applying. The dashboard page is rewritten
 # by the tailor step itself, and the per-application vault notes are the
 # record, so neither needs a call here.

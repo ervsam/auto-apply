@@ -147,7 +147,7 @@ def test_every_band_the_queue_can_give_has_a_group():
     groups = _group_order(page)
     for band in ("entry ai", "entry swe", "mid ai", "mid swe"):
         assert band in groups
-    assert "if(/^senior/.test(r.band)) return 'senior';" in page
+    assert "/^senior/.test(r.band) ? 'senior'" in page
     assert "r.band : 'unranked'" in page, "a band it does not know is still shown"
 
 
@@ -282,3 +282,25 @@ def test_a_phone_can_get_back_to_the_list_and_open_the_pdfs():
     page = render([_role(pdf_b64="JVBERi0=", letter_pdf_b64="JVBERi0=")])
     assert "history.back()" in page and "popstate" in page
     assert "id=pdflink" in page and "id=letterlink" in page
+
+
+def test_the_served_page_carries_the_forms_and_details_as_they_are_now():
+    from autoapply.dashboard import served_page
+    page = render([ROLE])
+    tricky = {"k": {"rows": [{"answer": "const details = [];</script>"}]}}
+    out = served_page(page, {}, tricky, [{"key": "city", "value": "Vancouver"}])
+    assert '\nconst details = [{"key": "city"' in out
+    assert "\nconst liveForms = {" in out and out.count("</script>") == page.count("</script>")
+    assert "\nconst details = [];" in page, "a page opened from disk has none"
+
+
+def test_every_role_carries_its_places_for_the_filter_and_the_groups():
+    from autoapply.dashboard import render
+    page = render([_role(location="Toronto, ON; Remote, United States")],
+                  lists={"old": [{"location": "London", "title": "T"}]})
+    assert [p["country"] for p in _payload(page)[0]["places"]] == [
+        "Canada", "United States"]
+    assert '"city": "London"' in page, "the lists below are filtered too"
+    assert "id=where" in page
+    for by in ("level", "country", "city"):
+        assert f'<option value="{by}"' in page

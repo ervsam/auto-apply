@@ -19,6 +19,7 @@ Each gate returns a verdict:
 
 from __future__ import annotations
 
+import json
 import re
 from functools import lru_cache
 from dataclasses import dataclass, field
@@ -566,8 +567,82 @@ def gate_unstated_location(title: str, text: str) -> GateResult:
     return GateResult("unstated_location", PASS, rule)
 
 
+# --------------------------------------------------------------------------- #
+# Spoken languages. Nothing to do with STRIKE_LANGUAGES, which are for code.
+# --------------------------------------------------------------------------- #
+# On 2026-12-23 a job rating AI answers in French was tailored for someone who
+# does not speak it, because nothing read what language the work is in. Over
+# 1,106 cached postings, 34 lines name a language other than English, and only
+# about half of them ask for it: the rest are "a plus", "polish a feature" or
+# the name of a product's market.
+_SPOKEN = ("french|german|spanish|portuguese|italian|dutch|polish|russian|"
+           "ukrainian|arabic|hebrew|turkish|hindi|punjabi|urdu|bengali|tamil|"
+           "mandarin|cantonese|chinese|japanese|korean|vietnamese|thai|"
+           "indonesian|malay|tagalog|swedish|norwegian|danish|finnish|greek|"
+           "czech|romanian|hungarian")
+_SPOKEN_NAME = re.compile(rf"\b({_SPOKEN})\b", re.I)
+_SPEAKS = re.compile(
+    r"\b(?:fluen\w+|proficien\w+|bilingual|trilingual|native|mother tongue|"
+    r"speak\w*|spoken|written|verbal|literacy|c1|c2|working knowledge of|"
+    r"command of|communication skills|language skills|language proficiency)\b",
+    re.I)
+_LANGUAGE_EXTRA = re.compile(
+    r"\b(?:a plus|plus|asset|nice[- ]to[- ]have|preferred|preferably|bonus|"
+    r"ideally|desirable|advantage|beneficial|not required|"
+    r"optional|helpful|welcome)\b", re.I)
+# "Generative AI Associate Korean Speaker", "Software Engineer, Agent (French)".
+_TITLE_LANGUAGE = re.compile(
+    rf"(?:[-\u2013\u2014,(]\s*|\b(?:associate|evaluators?|annotators?|"
+    rf"linguists?|trainers?|translators?)\s+)({_SPOKEN})\b"
+    rf"|\b({_SPOKEN})[- ](?:speak\w*|language|bilingual|linguist|translator)\b",
+    re.I)
+
+
+_SPEAKS_POLISH = re.compile(
+    r"\b(?:fluen\w+|proficien\w+|native|speak\w*)\s+(?:\w+\s+){0,3}polish\b", re.I)
+_OR_ENGLISH = re.compile(
+    rf"\benglish\s+(?:and\s*/\s*)?or\s+(?:{_SPOKEN})\b|"
+    rf"\b(?:{_SPOKEN})\s+(?:and\s*/\s*)?or\s+english\b|"
+    rf"\benglish\s*/\s*(?:{_SPOKEN})\b", re.I)
+
+
+def _his_spoken() -> set:
+    """What he speaks: "spoken_languages" in config/private.json."""
+    from .boards import PRIVATE_PATH
+    try:
+        said = json.loads(PRIVATE_PATH.read_text()).get("spoken_languages")
+    except (OSError, ValueError, AttributeError):
+        said = None
+    return {str(x).lower() for x in (said or ["English"])}
+
+
+def gate_spoken_language(title: str, text: str) -> GateResult:
+    rule = "the job is done in a spoken language that is not one of his"
+    his = _his_spoken()
+    m = _TITLE_LANGUAGE.search(title)
+    if m:
+        named = (m.group(1) or m.group(2)).lower()
+        if named not in his:
+            return GateResult("spoken_language", BLOCK, rule,
+                              f"{named.title()} is in the title")
+    for line in re.split(r"\n+|(?<=[.;!?])\s+", text or ""):
+        # The text arrives in lower case, where "polish a feature" and the
+        # language look the same.
+        named = {x.lower() for x in _SPOKEN_NAME.findall(line)
+                 if x.lower() != "polish" or _SPEAKS_POLISH.search(line)}
+        if not named or not _SPEAKS.search(line) or _LANGUAGE_EXTRA.search(line):
+            continue
+        if named & his:
+            continue
+        if "english" in his and _OR_ENGLISH.search(line):
+            continue
+        return GateResult("spoken_language", BLOCK, rule, line.strip()[:160])
+    return GateResult("spoken_language", PASS, rule)
+
+
 GATES: Dict[str, Callable[[str, str], GateResult]] = {
     "years_floor": gate_years_floor,
+    "spoken_language": gate_spoken_language,
     "never_claim": gate_never_claim,
     "domain": gate_domain,
     "tooling": gate_tooling,

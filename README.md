@@ -4,14 +4,16 @@ Finds job postings across company job boards, drops anything already applied
 to, screens what is left against written criteria, then tailors a LaTeX resume
 and drafts a cover letter for the roles worth an hour.
 
-Scope stops at ready-to-review. It never fills or submits an application form,
-and it never sends anything.
+Scope stops before submit. It can fill in an application form in a browser
+window, but a person reads it and presses the button. It never sends anything.
 
 ```bash
 python -m autoapply run -v                                  # source, dedupe, rank
 python -m autoapply screen --judge -v                       # gates, then the model
 python -m autoapply tailor --all --new-only -v              # resume, letter, PDF
+python -m autoapply forms                                   # read each form, draft the answers
 python -m autoapply dashboard --serve                       # review the queue
+python -m autoapply fill --company Acme                     # fill one form in a browser, then stop
 ```
 
 ## The design rule
@@ -214,9 +216,22 @@ to quote a sentence in the draft. The draft goes back once with those
 findings, and the revision is kept only if it still passes every mechanical
 check and the critic finds strictly fewer things in it.
 
+**The form** (`forms.py`, `answers.py`, `fill.py`) covers every
+system above except Workday, which wants an account before it shows a form, and
+Breezy. The questions are read without a browser and sorted in code. Names, links and
+work permits come from a private details file and are never guessed. Open
+questions get a full draft from the same verified facts as the letter, and a
+number that is in none of the sources sends the draft back. Everything else,
+including legal statements and questions about identity, is left to the person.
+
+`fill` types the answers into the real page and reads each one back, so a
+field that did not take is reported and not counted. Every click goes through
+one function that refuses a submit button, and the page's submit event is
+blocked while filling runs.
+
 ## Tests
 
-About 700 tests, no pytest, no network:
+About 750 tests, no pytest, no network:
 
 ```bash
 python3 run_tests.py            # everything

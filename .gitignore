@@ -17,6 +17,7 @@ config/drafts/
 config/good-letters/
 config/false-claims.json
 config/private.json
+config/answers.json
 
 # The launchd files for one Mac. scripts/autoapply.example.plist is the pattern.
 scripts/com.*.plist
